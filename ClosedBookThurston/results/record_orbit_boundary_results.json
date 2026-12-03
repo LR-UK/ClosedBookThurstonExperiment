@@ -1,0 +1,9 @@
+{
+  "operator_offset_max_error": 2.7755575615628914e-15,
+  "operator_lower_bound_max_violation": 0.0,
+  "parabolic_example": "a=1 gives spectral radius exactly 1, not strictly greater than 1",
+  "record_limit_max_error": 4.0000001311213396e-08,
+  "invariance_max_violation": 0.0,
+  "tests_run": 2,
+  "passed": true
+}

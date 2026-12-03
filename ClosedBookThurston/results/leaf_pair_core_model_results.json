@@ -1,0 +1,11 @@
+{
+  "cone_pairs": 5400,
+  "maximum_l1_identity_absolute_error": 3.197442310920451e-14,
+  "maximum_product_over_euclidean_distance": 1.414213457865714,
+  "finite_grid_cores": 1110,
+  "missing_grid_points_checked": 7168,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "scope": "Finite cone/grid models only; no recurrent-leaf area-count verification."
+}

@@ -1,0 +1,50 @@
+{
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "samples": [
+    {
+      "height": 1,
+      "width": 1,
+      "energy": 16.2,
+      "energy_over_height": 16.2
+    },
+    {
+      "height": 100,
+      "width": 10,
+      "energy": 75.26462142857143,
+      "energy_over_height": 0.7526462142857143
+    },
+    {
+      "height": 10000,
+      "width": 100,
+      "energy": 751.2222846214286,
+      "energy_over_height": 0.07512222846214285
+    },
+    {
+      "height": 1000000,
+      "width": 1000,
+      "energy": 7520.410799998907,
+      "energy_over_height": 0.007520410799998907
+    },
+    {
+      "height": 100000000,
+      "width": 10000,
+      "energy": 75213.25822285714,
+      "energy_over_height": 0.0007521325822285714
+    },
+    {
+      "height": 10000000000,
+      "width": 100000,
+      "energy": 752141.8286794286,
+      "energy_over_height": 7.521418286794286e-05
+    },
+    {
+      "height": 1000000000000,
+      "width": 1000000,
+      "energy": 7521427.542867943,
+      "energy_over_height": 7.521427542867943e-06
+    }
+  ],
+  "scope": "Explicit energy and algebra checks; not a theorem verifier."
+}

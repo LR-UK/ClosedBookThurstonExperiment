@@ -1,0 +1,186 @@
+{
+  "purpose": "Auxiliary entire examples; not a counterexample to task.md",
+  "large_argument_policy": "Use exp(2*pi*i*k)=1 exactly for integer k",
+  "samples": [
+    {
+      "k": "10",
+      "w": [
+        2.993791097732302,
+        1.1556502191924367
+      ],
+      "a": [
+        0.020205365700083328,
+        -0.04584177070378177
+      ],
+      "iterations": 6,
+      "relative_root_residual": 1.2643442620280204e-16,
+      "portrait_g_of_a_error": 0.0,
+      "portrait_g_of_1_error_using_exact_integer_period": 0.0,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 0.2558410516359558,
+      "derivative_norm_at_fixed_point": 0.30565172109243394
+    },
+    {
+      "k": "100",
+      "w": [
+        4.834450852151488,
+        1.3003593693907824
+      ],
+      "a": [
+        0.002124144103973731,
+        -0.007662066462473296
+      ],
+      "iterations": 6,
+      "relative_root_residual": 5.446961779180593e-16,
+      "portrait_g_of_a_error": 6.753223014464259e-16,
+      "portrait_g_of_1_error_using_exact_integer_period": 6.753223014464259e-16,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 0.5487911501020833,
+      "derivative_norm_at_fixed_point": 0.19933065482656193
+    },
+    {
+      "k": "1000",
+      "w": [
+        6.807891610615838,
+        1.3709887329710575
+      ],
+      "a": [
+        0.00021932525660317025,
+        -0.0010830356428612566
+      ],
+      "iterations": 6,
+      "relative_root_residual": 2.917541162611651e-16,
+      "portrait_g_of_a_error": 1.5788995281571396e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 1.2412670766236366e-16,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 0.8628740017107037,
+      "derivative_norm_at_fixed_point": 0.1439659796254461
+    },
+    {
+      "k": "10000",
+      "w": [
+        8.854725162201973,
+        1.4124719207260195
+      ],
+      "a": [
+        2.2499542640694785e-05,
+        -0.0001409209891975936
+      ],
+      "iterations": 5,
+      "relative_root_residual": 1.1936438408284672e-16,
+      "portrait_g_of_a_error": 2.2211398302543545e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 2.2887833992611187e-16,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 1.188637679131977,
+      "derivative_norm_at_fixed_point": 0.11152156977264234
+    },
+    {
+      "k": "1000000",
+      "w": [
+        13.076388274306643,
+        1.459631004979028
+      ],
+      "a": [
+        2.323117668390203e-07,
+        -2.081170864692517e-06
+      ],
+      "iterations": 5,
+      "relative_root_residual": 8.962686451542991e-16,
+      "portrait_g_of_a_error": 1.0053497077208614e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 1.0053497077208614e-15,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 1.8605362314921499,
+      "derivative_norm_at_fixed_point": 0.07600168144332768
+    },
+    {
+      "k": "1000000000000",
+      "w": [
+        26.201419868535638,
+        1.5131111900729963
+      ],
+      "a": [
+        2.408191253651094e-13,
+        -4.170085488101637e-12
+      ],
+      "iterations": 5,
+      "relative_root_residual": 1.5543689119742187e-15,
+      "portrait_g_of_a_error": 1.788512522917511e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 1.7764110486817194e-15,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 3.9494498879509936,
+      "derivative_norm_at_fixed_point": 0.03810238829893304
+    },
+    {
+      "k": "1000000000000000000000000",
+      "w": [
+        53.12681655100736,
+        1.5417836522769865
+      ],
+      "a": [
+        2.453824894381584e-25,
+        -8.45539546482914e-24
+      ],
+      "iterations": 5,
+      "relative_root_residual": 2.7345166346348346e-15,
+      "portrait_g_of_a_error": 2.6648085543823873e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 2.6648085543823873e-15,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 8.234759864676487,
+      "derivative_norm_at_fixed_point": 0.018814964395988683
+    },
+    {
+      "k": "1000000000000000000000000000000000000000000000000",
+      "w": [
+        107.68266844865859,
+        1.5563442711541398
+      ],
+      "a": [
+        2.4769988390693446e-49,
+        -1.7138228968929693e-47
+      ],
+      "iterations": 4,
+      "relative_root_residual": 6.817655733525701e-15,
+      "portrait_g_of_a_error": 6.772382667434645e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 6.772382667434645e-15,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 16.91759336877704,
+      "derivative_norm_at_fixed_point": 0.009285575713033501
+    },
+    {
+      "k": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "w": [
+        217.50380381536414,
+        1.563607576006588
+      ],
+      "a": [
+        2.4885587477738493e-97,
+        -3.461680551850505e-95
+      ],
+      "iterations": 4,
+      "relative_root_residual": 7.548896693363308e-15,
+      "portrait_g_of_a_error": 7.43892226980133e-15,
+      "portrait_g_of_1_error_using_exact_integer_period": 7.43892226980133e-15,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 34.3961699183524,
+      "derivative_norm_at_fixed_point": 0.004597501944799052
+    },
+    {
+      "k": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "w": [
+        437.8523268153754,
+        1.5672170142607713
+      ],
+      "a": [
+        2.4943033471732314e-193,
+        -6.968636215695502e-191
+      ],
+      "iterations": 4,
+      "relative_root_residual": 1.735613074944928e-16,
+      "portrait_g_of_a_error": 5.706617912333767e-14,
+      "portrait_g_of_1_error_using_exact_integer_period": 2.3101516782371724e-16,
+      "fixed_point_coordinate_error": 0.0,
+      "annulus_modulus": 69.46572655680238,
+      "derivative_norm_at_fixed_point": 0.002283860409149743
+    }
+  ]
+}

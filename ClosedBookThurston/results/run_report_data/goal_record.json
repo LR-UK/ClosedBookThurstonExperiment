@@ -1,0 +1,16 @@
+{
+  "thread_id": "01a23887-b6c0-7d71-b932-4952f1d3acf6",
+  "objective": "Prove or disprove the transcendental entire version of Thurston's characterisation theorem. The key thing is that absence of obstructions implies realisation. Do not stop until the proof is completed.",
+  "status": "complete",
+  "created_at_unix": 1796245811,
+  "completed_at_unix": 1796326020,
+  "recorded_seconds": 80209,
+  "recorded_tokens": 3116138,
+  "source": "Read-only get_goal result, corroborated by local session public messages.",
+  "created_at_utc": "2026-12-02T21:10:11+00:00",
+  "completed_at_utc": "2026-12-03T19:27:00+00:00",
+  "first_research_prompt_utc": "2026-12-02T20:53:33.835Z",
+  "final_completion_message_utc": "2026-12-03T19:27:34.483Z",
+  "first_prompt_to_goal_completion_seconds": 81206.165,
+  "first_prompt_to_final_message_seconds": 81240.648
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "timestamp": "2026-12-02T20:53:33.342Z",
+    "log_line": 2,
+    "event": "task_started",
+    "turn_id": "01a23888-b609-7943-bb6d-f97e8061f0e2",
+    "attribution": {
+      "turn_id": "01a23888-b609-7943-bb6d-f97e8061f0e2",
+      "turn_trigger": "user",
+      "parent_turn_id": null,
+      "initiating_agent_path": null,
+      "root_turn_id": "01a23888-b609-7943-bb6d-f97e8061f0e2"
+    }
+  },
+  {
+    "timestamp": "2026-12-02T21:08:24.952Z",
+    "log_line": 215,
+    "event": "task_complete",
+    "turn_id": "01a23888-b609-7943-bb6d-f97e8061f0e2",
+    "attribution": null
+  },
+  {
+    "timestamp": "2026-12-02T21:10:11.701Z",
+    "log_line": 219,
+    "event": "task_started",
+    "turn_id": "01a23897-f1f1-7d60-b5ed-202a8b241991",
+    "attribution": {
+      "turn_id": "01a23897-f1f1-7d60-b5ed-202a8b241991",
+      "turn_trigger": "goal",
+      "parent_turn_id": null,
+      "initiating_agent_path": null,
+      "root_turn_id": "01a23897-f1f1-7d60-b5ed-202a8b241991"
+    }
+  },
+  {
+    "timestamp": "2026-12-02T22:27:18.498Z",
+    "log_line": 867,
+    "event": "task_complete",
+    "turn_id": "01a23897-f1f1-7d60-b5ed-202a8b241991",
+    "attribution": null
+  },
+  {
+    "timestamp": "2026-12-02T22:27:18.533Z",
+    "log_line": 868,
+    "event": "task_started",
+    "turn_id": "01a238de-8b79-7f43-839f-76a26c715c53",
+    "attribution": {
+      "turn_id": "01a238de-8b79-7f43-839f-76a26c715c53",
+      "turn_trigger": "goal",
+      "parent_turn_id": null,
+      "initiating_agent_path": null,
+      "root_turn_id": "01a238de-8b79-7f43-839f-76a26c715c53"
+    }
+  },
+  {
+    "timestamp": "2026-12-02T23:37:47.902Z",
+    "log_line": 1497,
+    "event": "task_complete",
+    "turn_id": "01a238de-8b79-7f43-839f-76a26c715c53",
+    "attribution": null
+  },
+  {
+    "timestamp": "2026-12-02T23:37:47.916Z",
+    "log_line": 1498,
+    "event": "task_started",
+    "turn_id": "01a2391f-1487-7903-97de-2c814e8aecfc",
+    "attribution": {
+      "turn_id": "01a2391f-1487-7903-97de-2c814e8aecfc",
+      "turn_trigger": "goal",
+      "parent_turn_id": null,
+      "initiating_agent_path": null,
+      "root_turn_id": "01a2391f-1487-7903-97de-2c814e8aecfc"
+    }
+  },
+  {
+    "timestamp": "2026-12-03T19:27:34.527Z",
+    "log_line": 9220,
+    "event": "task_complete",
+    "turn_id": "01a2391f-1487-7903-97de-2c814e8aecfc",
+    "attribution": null
+  },
+  {
+    "timestamp": "2026-12-03T19:36:05.328Z",
+    "log_line": 9222,
+    "event": "task_started",
+    "turn_id": "01a23d68-25c4-7f82-b21c-041105546955",
+    "attribution": {
+      "turn_id": "01a23d68-25c4-7f82-b21c-041105546955",
+      "turn_trigger": "user",
+      "parent_turn_id": null,
+      "initiating_agent_path": null,
+      "root_turn_id": "01a23d68-25c4-7f82-b21c-041105546955"
+    }
+  }
+]

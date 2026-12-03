@@ -1,0 +1,17 @@
+{
+  "scope": "Report coverage and provenance integrity; not a mathematical proof check.",
+  "passed": true,
+  "generated_utc": "2026-12-03T20:00:20.914061+00:00",
+  "milestones": 60,
+  "supplied_pdfs_and_bibliography_entries": 56,
+  "user_authored_instructions_preserved": 3,
+  "goal_seconds": 80209,
+  "goal_duration": "22:16:49",
+  "first_prompt_to_final_message_seconds": 81240.648,
+  "test_files": 26,
+  "test_functions": 88,
+  "proof_unchanged_sha256": "3580211b6196727ccbed4f6a89e612c563a6da3d0e862a132545b07f831e391c",
+  "task_snapshot_sha256": "bb9c7d181632861329124d1e78e70775d66a1661d5640912922ee7199f65611d",
+  "report_sha256": "48eae98e295357bb56592706f4fee8389cf8c1ee26e4770dcb01ea30c0491eca",
+  "report_words": 8637
+}

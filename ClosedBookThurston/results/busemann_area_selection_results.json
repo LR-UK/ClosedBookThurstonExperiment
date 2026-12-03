@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "size": 6,
+      "zero_target": true,
+      "initial_area_error": 0.2957277933515508,
+      "final_area_error": 0.0032953641028310634
+    },
+    {
+      "size": 2,
+      "zero_target": false,
+      "initial_area_error": 0.024944306464082966,
+      "final_area_error": 0.00010332707170879196
+    },
+    {
+      "size": 4,
+      "zero_target": true,
+      "initial_area_error": 0.2629971063869213,
+      "final_area_error": 0.002298151862167739
+    },
+    {
+      "size": 2,
+      "zero_target": false,
+      "initial_area_error": 0.059454116195120865,
+      "final_area_error": 0.00023816269167542536
+    },
+    {
+      "size": 5,
+      "zero_target": true,
+      "initial_area_error": 0.22476114334483055,
+      "final_area_error": 0.0022823228807253644
+    },
+    {
+      "size": 3,
+      "zero_target": false,
+      "initial_area_error": 0.06759425114917961,
+      "final_area_error": 0.0003282099339190214
+    },
+    {
+      "size": 2,
+      "zero_target": true,
+      "initial_area_error": 0.19478705831675086,
+      "final_area_error": 0.0018056429845937868
+    },
+    {
+      "size": 4,
+      "zero_target": false,
+      "initial_area_error": 0.13208596419340396,
+      "final_area_error": 0.0006991678869666257
+    },
+    {
+      "size": 4,
+      "zero_target": true,
+      "initial_area_error": 0.12782752132805048,
+      "final_area_error": 0.001792688177424527
+    },
+    {
+      "size": 5,
+      "zero_target": false,
+      "initial_area_error": 0.12412446173426406,
+      "final_area_error": 0.0011138467160677415
+    },
+    {
+      "size": 6,
+      "zero_target": true,
+      "initial_area_error": 0.15773700516492778,
+      "final_area_error": 0.0016688885334680918
+    },
+    {
+      "size": 5,
+      "zero_target": false,
+      "initial_area_error": 0.2581529817955487,
+      "final_area_error": 0.0016118709455988436
+    },
+    {
+      "size": 4,
+      "zero_target": true,
+      "initial_area_error": 0.17223269430274601,
+      "final_area_error": 0.002918324683874835
+    },
+    {
+      "size": 6,
+      "zero_target": false,
+      "initial_area_error": 0.22222843982134138,
+      "final_area_error": 0.001189349787456953
+    },
+    {
+      "size": 5,
+      "zero_target": true,
+      "initial_area_error": 0.1914606754724878,
+      "final_area_error": 0.0029130260871878108
+    },
+    {
+      "size": 3,
+      "zero_target": false,
+      "initial_area_error": 0.21977596361583923,
+      "final_area_error": 0.0012082687174381906
+    }
+  ],
+  "maximum_final_area_L1_error": 0.0032953641028310634,
+  "maximum_final_coefficient_error": 0.0012442167467854315,
+  "maximum_final_stationarity_error": 3.6794567215281404e-07,
+  "scope": "Weighted Lp smooth-max models; not computations on Teichmuller space.",
+  "tests_run": 1,
+  "successful": true
+}

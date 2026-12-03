@@ -1,0 +1,926 @@
+[
+  {
+    "file": "adapted_base_for_boundary_face.md",
+    "created_utc": "2026-12-03T18:12:51.430633+00:00",
+    "modified_utc": "2026-12-03T18:12:51.430633+00:00",
+    "bytes": 4789,
+    "sha256": "898e8176e846167e243c8d930a1949c4f4322c9ff4df24fa142a14d9f3cd65b0"
+  },
+  {
+    "file": "additional_test_report.txt",
+    "created_utc": "2026-12-02T23:28:53.694299+00:00",
+    "modified_utc": "2026-12-03T19:23:54.622595+00:00",
+    "bytes": 14500,
+    "sha256": "ad8ec4fe77aeb798ea767a0ce0b1704d56df4c3945b90ad884fe0ef19027944b"
+  },
+  {
+    "file": "almost_intersection_stability_gap.md",
+    "created_utc": "2026-12-03T14:24:09.146440+00:00",
+    "modified_utc": "2026-12-03T16:14:29.015844+00:00",
+    "bytes": 5608,
+    "sha256": "0923bf1e8b34014bb9d3ef9d707abb6be67ef2f89632c7a2c7a03cb9013ab84e"
+  },
+  {
+    "file": "analytic_derivation.md",
+    "created_utc": "2026-12-02T21:56:02.391953+00:00",
+    "modified_utc": "2026-12-02T23:20:40.374767+00:00",
+    "bytes": 17925,
+    "sha256": "24e1274b7ab1a35866e243a14f0099d3b7bdcc792f950a0d9c5c5f5961c68cee"
+  },
+  {
+    "file": "annular_surplus_certificate.md",
+    "created_utc": "2026-12-03T04:51:25.895846+00:00",
+    "modified_utc": "2026-12-03T04:51:25.895846+00:00",
+    "bytes": 3911,
+    "sha256": "879d510beb7ca8829a92527c6807113b3e294411086a909fdcaed3a383283a8e"
+  },
+  {
+    "file": "boundary_face_operator.md",
+    "created_utc": "2026-12-03T17:43:04.149947+00:00",
+    "modified_utc": "2026-12-03T18:10:08.265469+00:00",
+    "bytes": 8030,
+    "sha256": "4512575590cb9e2a31b78e02ed9b44817a332c3f2a3f5cdb651cff280ee90801"
+  },
+  {
+    "file": "bounded_tree_competitor_results.json",
+    "created_utc": "2026-12-03T07:27:35.620210+00:00",
+    "modified_utc": "2026-12-03T07:27:35.624744+00:00",
+    "bytes": 424,
+    "sha256": "d69a4363a63fb02ce19eccd8acfe649b88975fcd89869b8b69dd5c67edd6d65e"
+  },
+  {
+    "file": "bounded_tree_competitors.md",
+    "created_utc": "2026-12-03T07:25:00.698783+00:00",
+    "modified_utc": "2026-12-03T07:25:00.699785+00:00",
+    "bytes": 7959,
+    "sha256": "b89a5c9a7e03c441f5cdba752df1c68407682f51afc299215538253d926427b3"
+  },
+  {
+    "file": "busemann_area_selection_results.json",
+    "created_utc": "2026-12-03T18:08:07.703224+00:00",
+    "modified_utc": "2026-12-03T18:08:07.705426+00:00",
+    "bytes": 2894,
+    "sha256": "fb4c80953c4ced0520b74cd3fca72c9df7df6b404481ead947783fc37773fd6c"
+  },
+  {
+    "file": "busemann_component_areas.md",
+    "created_utc": "2026-12-03T18:06:50.752993+00:00",
+    "modified_utc": "2026-12-03T18:06:50.754500+00:00",
+    "bytes": 8689,
+    "sha256": "f84f4a993d72d9c7a1d9bc5e5845039af1bd7c46b89f0633d44971fb0051d2df"
+  },
+  {
+    "file": "busemann_directional_profiles.md",
+    "created_utc": "2026-12-03T17:37:46.882830+00:00",
+    "modified_utc": "2026-12-03T18:49:43.270240+00:00",
+    "bytes": 7684,
+    "sha256": "b7f4f54a9abc64d7ef99b55aea4b793d0870b355c21e62684832b9384a4c433b"
+  },
+  {
+    "file": "busemann_profile_model_results.json",
+    "created_utc": "2026-12-03T17:44:36.472372+00:00",
+    "modified_utc": "2026-12-03T17:44:36.472372+00:00",
+    "bytes": 581,
+    "sha256": "63afe69f354f81e2f1785ab41fc470e97a182aee6f64ce5756dafcfdc692e114"
+  },
+  {
+    "file": "calculation_results.json",
+    "created_utc": "2026-12-02T21:00:45.005593+00:00",
+    "modified_utc": "2026-12-02T21:00:45.006595+00:00",
+    "bytes": 5326,
+    "sha256": "f10fce6d19d786234df8b0e6d0d3637ae7c25582c5f874515d0592f553f3bbe3"
+  },
+  {
+    "file": "calculations.py",
+    "created_utc": "2026-12-02T21:00:39.314068+00:00",
+    "modified_utc": "2026-12-02T21:00:39.314068+00:00",
+    "bytes": 5152,
+    "sha256": "e0fbdce203ad247101e0b4a1ce31b75f879933e67acc71420e63a939e62ab05b"
+  },
+  {
+    "file": "collect_run_report.py",
+    "created_utc": "2026-12-03T19:41:07.665967+00:00",
+    "modified_utc": "2026-12-03T19:42:09.629667+00:00",
+    "bytes": 5667,
+    "sha256": "d021f297510dfee85c14f74b3193025e499b7b8a40de3e125bc81cf98ebafb00"
+  },
+  {
+    "file": "compact_core_energy_route.md",
+    "created_utc": "2026-12-03T05:13:19.879137+00:00",
+    "modified_utc": "2026-12-03T07:33:56.089696+00:00",
+    "bytes": 7077,
+    "sha256": "b806d2cbc508cda132044a281a6ea9c2a0dfe10e38676de8e2fa70010036b3f2"
+  },
+  {
+    "file": "conclusions.md",
+    "created_utc": "2026-12-02T21:04:24.144822+00:00",
+    "modified_utc": "2026-12-03T19:23:57.290844+00:00",
+    "bytes": 25739,
+    "sha256": "0036ca09dfa633d962a08c1b777152e45a4bb43662775ee576fa0a070ae8c312"
+  },
+  {
+    "file": "critical_cosine_efficiency.md",
+    "created_utc": "2026-12-03T02:51:02.246963+00:00",
+    "modified_utc": "2026-12-03T03:16:45.141516+00:00",
+    "bytes": 10259,
+    "sha256": "cc6927d7d68a7d8746f9afabfbe2674798571bf783a2e03248159894a3b5ff59"
+  },
+  {
+    "file": "critical_cosine_results.json",
+    "created_utc": "2026-12-03T02:52:07.127452+00:00",
+    "modified_utc": "2026-12-03T03:16:59.659513+00:00",
+    "bytes": 3144,
+    "sha256": "5a6a6bba64f7827d3ba5ec5733b961a8cb6757f74ea912cdc484c6500b02e622"
+  },
+  {
+    "file": "critical_thin_efficiency.md",
+    "created_utc": "2026-12-03T04:52:59.261241+00:00",
+    "modified_utc": "2026-12-03T05:33:51.719180+00:00",
+    "bytes": 10315,
+    "sha256": "4f6f6c99996a1adc02263352972cd9151349baf03c01aa8ca95aa337f01687d5"
+  },
+  {
+    "file": "critical_thin_efficiency_results.json",
+    "created_utc": "2026-12-03T04:54:45.249394+00:00",
+    "modified_utc": "2026-12-03T05:07:46.634946+00:00",
+    "bytes": 2366,
+    "sha256": "56e21d7adedfd24fa81f0f5253450f62fffe728605f79664a56437cd5e35a8fc"
+  },
+  {
+    "file": "cylinder_energy_results.json",
+    "created_utc": "2026-12-03T00:02:02.783288+00:00",
+    "modified_utc": "2026-12-03T01:48:52.807336+00:00",
+    "bytes": 1168,
+    "sha256": "3fdc33aab67b73e3b642940006c1059da9baec2f184494ec08e5e6c89b9e462f"
+  },
+  {
+    "file": "degenerating_exponential_family.md",
+    "created_utc": "2026-12-02T22:49:52.969027+00:00",
+    "modified_utc": "2026-12-03T03:00:46.000775+00:00",
+    "bytes": 9355,
+    "sha256": "56bb687eb810acb2c3f0fa05498f8c4227a469d31efe7a945916b43652f39cc4"
+  },
+  {
+    "file": "degenerating_exponential_family.py",
+    "created_utc": "2026-12-02T22:49:55.738048+00:00",
+    "modified_utc": "2026-12-02T22:49:55.738048+00:00",
+    "bytes": 2525,
+    "sha256": "7997e44c3411c55a8256251356ca6d2848b49c73da12ae594a2c2e7950194c51"
+  },
+  {
+    "file": "degenerating_exponential_results.json",
+    "created_utc": "2026-12-02T22:50:08.573383+00:00",
+    "modified_utc": "2026-12-02T22:50:08.573383+00:00",
+    "bytes": 6220,
+    "sha256": "6106e177715a40f09826e741cccc098746e327dea5ad03761bbe3213c3fe0c81"
+  },
+  {
+    "file": "derivation.md",
+    "created_utc": "2026-12-02T21:04:21.576759+00:00",
+    "modified_utc": "2026-12-02T21:27:41.637221+00:00",
+    "bytes": 18798,
+    "sha256": "d554f007ba655574650fe623c5e1ebb806ced04500a5661a5d0f2bfc74fef852"
+  },
+  {
+    "file": "directional_all_curves.md",
+    "created_utc": "2026-12-03T02:11:10.143810+00:00",
+    "modified_utc": "2026-12-03T02:19:49.344270+00:00",
+    "bytes": 9735,
+    "sha256": "b7541bd7c3e6dd78a6e8a9c1b52787c3dc14c91b948f98e48aa49996ff2d594c"
+  },
+  {
+    "file": "directional_energy_limit.md",
+    "created_utc": "2026-12-03T10:50:21.123126+00:00",
+    "modified_utc": "2026-12-03T11:21:24.416020+00:00",
+    "bytes": 7554,
+    "sha256": "538673e9c6052e72afb178c5422e3fd7254022cb0624c1bbae3cfcaa7f960dfa"
+  },
+  {
+    "file": "directional_energy_results.json",
+    "created_utc": "2026-12-03T11:23:34.613664+00:00",
+    "modified_utc": "2026-12-03T11:23:34.613664+00:00",
+    "bytes": 2619,
+    "sha256": "638b372002f332a56d8c6b77f2cb4a7d9642fd718c06b79b68030c515cd1ad9c"
+  },
+  {
+    "file": "directional_limit_warnings.md",
+    "created_utc": "2026-12-03T11:33:22.256386+00:00",
+    "modified_utc": "2026-12-03T11:33:22.257399+00:00",
+    "bytes": 3142,
+    "sha256": "c0645c88c85aa056a88baac7f88afae33b7ea349e62ed079fdd7cf6c4ae9c787"
+  },
+  {
+    "file": "directional_minimizer_speed.md",
+    "created_utc": "2026-12-03T16:39:47.894902+00:00",
+    "modified_utc": "2026-12-03T16:50:37.839185+00:00",
+    "bytes": 7016,
+    "sha256": "82a3a3b87313c542f6641ef07fa61c8ced5537094a0491dd06f2530427d7d71c"
+  },
+  {
+    "file": "displacement_first_variation_results.json",
+    "created_utc": "2026-12-03T09:30:13.302722+00:00",
+    "modified_utc": "2026-12-03T09:30:13.303720+00:00",
+    "bytes": 2529,
+    "sha256": "c3f77e27a3fc627aa1678f2d0ad5d1eb532615551fc3bac30d8d2800075fa9b6"
+  },
+  {
+    "file": "duality_degeneracy_example.md",
+    "created_utc": "2026-12-03T06:03:39.013357+00:00",
+    "modified_utc": "2026-12-03T06:03:39.014360+00:00",
+    "bytes": 3050,
+    "sha256": "a8de4f45542c8c34bec381f8a88b84d32033702b510f34907c1df326414c258d"
+  },
+  {
+    "file": "ergodic_near_minimum_exclusion.md",
+    "created_utc": "2026-12-03T16:48:53.562907+00:00",
+    "modified_utc": "2026-12-03T16:48:53.562907+00:00",
+    "bytes": 3797,
+    "sha256": "41b5e0fd66d3e63182a959dd774951f8897b7b9160e9b39ed53bb95d7c130f37"
+  },
+  {
+    "file": "essential_tree_energy_normalization.md",
+    "created_utc": "2026-12-03T07:32:09.963967+00:00",
+    "modified_utc": "2026-12-03T07:32:09.963967+00:00",
+    "bytes": 7344,
+    "sha256": "24f3ac7b032e7ef55e8a1c3e4611a691580b723ce69f7ed203df6eb27de348e4"
+  },
+  {
+    "file": "evidence.md",
+    "created_utc": "2026-12-02T21:06:30.871179+00:00",
+    "modified_utc": "2026-12-03T19:23:51.517450+00:00",
+    "bytes": 63302,
+    "sha256": "c7fa0c6174bc8dea38325eeff676454b62630645fa9d407415fa1605f77a7450"
+  },
+  {
+    "file": "fat_component_budget.md",
+    "created_utc": "2026-12-03T03:36:39.385371+00:00",
+    "modified_utc": "2026-12-03T03:38:51.856973+00:00",
+    "bytes": 14504,
+    "sha256": "218b05171a7b4133cd47af5ccfd16ebc1cdf70e3b87db59b304aa1bfd58ff4df"
+  },
+  {
+    "file": "fat_pole_configuration_control.md",
+    "created_utc": "2026-12-03T14:42:18.516109+00:00",
+    "modified_utc": "2026-12-03T14:42:18.516109+00:00",
+    "bytes": 7721,
+    "sha256": "697221743e205ced11d58448f25c0dca5e6f3e33059c3e297e4dcc00ffa71f09"
+  },
+  {
+    "file": "fixed_multicurve_energy.md",
+    "created_utc": "2026-12-03T00:16:57.104010+00:00",
+    "modified_utc": "2026-12-03T01:53:18.149781+00:00",
+    "bytes": 7587,
+    "sha256": "bac8fc51339a933bd01d2fbeea28d0292d8f9ed55f3b9b47a1168d5a45fb85f4"
+  },
+  {
+    "file": "flow_averaging_reduction.md",
+    "created_utc": "2026-12-03T11:56:12.262466+00:00",
+    "modified_utc": "2026-12-03T12:09:55.068784+00:00",
+    "bytes": 13649,
+    "sha256": "0d730bf4b3ac974b4c02565775c50b36f7786d90b64e52747b02beae1e475bb8"
+  },
+  {
+    "file": "foliation_tree_energy.md",
+    "created_utc": "2026-12-03T10:32:56.644683+00:00",
+    "modified_utc": "2026-12-03T10:35:45.651736+00:00",
+    "bytes": 5377,
+    "sha256": "365404937966890cdcae6f4b32316c48b98dcf6759ed4348b118e9a5dfebb46b"
+  },
+  {
+    "file": "format_proof_math.py",
+    "created_utc": "2026-12-03T19:10:41.144649+00:00",
+    "modified_utc": "2026-12-03T19:15:27.858499+00:00",
+    "bytes": 2623,
+    "sha256": "d1df8e4b2f38d4808269e0dac9dd299ed149d2189824828523de1614a60b5376"
+  },
+  {
+    "file": "four_mark_detector_results.json",
+    "created_utc": "2026-12-03T02:18:00.285676+00:00",
+    "modified_utc": "2026-12-03T02:18:00.286680+00:00",
+    "bytes": 538,
+    "sha256": "206ef1691e120486a60b5c65375055474f9a9d547a85fa3b793135ca26b8bd3a"
+  },
+  {
+    "file": "four_marked_energy_proof.md",
+    "created_utc": "2026-12-02T23:59:30.955913+00:00",
+    "modified_utc": "2026-12-02T23:59:30.956913+00:00",
+    "bytes": 13900,
+    "sha256": "924ae284eeb4339ab89f03373f8c7dee09bb9917d0458775aec6f01e112c469f"
+  },
+  {
+    "file": "four_marked_points_reduction.md",
+    "created_utc": "2026-12-02T23:16:39.615052+00:00",
+    "modified_utc": "2026-12-03T00:02:54.068976+00:00",
+    "bytes": 6510,
+    "sha256": "5e671bf9a9d7721145b4ff6a39319752fa1e366bcdf3257060120b2f85727a80"
+  },
+  {
+    "file": "global_extremal_gradient.md",
+    "created_utc": "2026-12-03T14:56:16.128330+00:00",
+    "modified_utc": "2026-12-03T16:16:32.507205+00:00",
+    "bytes": 5966,
+    "sha256": "24222dc64fea1ddcbb4eb814d86043e652ec532866d5ef322d7e9625fea7974c"
+  },
+  {
+    "file": "global_extremal_gradient_results.json",
+    "created_utc": "2026-12-03T15:04:26.499574+00:00",
+    "modified_utc": "2026-12-03T15:04:26.501084+00:00",
+    "bytes": 382,
+    "sha256": "22bd6ec579c24cc6fe5996a220a1aee7634620e8352ae9ee553c504d5be117c3"
+  },
+  {
+    "file": "graph_to_conformal_gap.md",
+    "created_utc": "2026-12-03T07:42:59.623260+00:00",
+    "modified_utc": "2026-12-03T09:32:19.188847+00:00",
+    "bytes": 4976,
+    "sha256": "73cf558d5c5e1cba4adc9e6c76afcf5af8592639cb33d570788b233f964e4de0"
+  },
+  {
+    "file": "infinite_univalent_chains.md",
+    "created_utc": "2026-12-03T01:06:36.900018+00:00",
+    "modified_utc": "2026-12-03T01:23:23.081134+00:00",
+    "bytes": 5976,
+    "sha256": "fcd0ee158779ef64a11a7c00badb86b6dad61cfaf373ec2c8d5d46d4ed466839"
+  },
+  {
+    "file": "invariant_density_calibration.md",
+    "created_utc": "2026-12-03T13:45:32.548109+00:00",
+    "modified_utc": "2026-12-03T14:09:56.750619+00:00",
+    "bytes": 9013,
+    "sha256": "a07b18226ed3796b38bac57dec72928e0a0b95d2d83ccd8f917d84b057b967a8"
+  },
+  {
+    "file": "invariant_density_calibration_results.json",
+    "created_utc": "2026-12-03T13:46:50.196441+00:00",
+    "modified_utc": "2026-12-03T13:46:50.196441+00:00",
+    "bytes": 536,
+    "sha256": "04a68b791371f7d1a69f651d0e01408b391796e45c114161172c0a99e0e619d5"
+  },
+  {
+    "file": "invariant_reweighting.md",
+    "created_utc": "2026-12-03T17:06:12.777873+00:00",
+    "modified_utc": "2026-12-03T17:06:12.777873+00:00",
+    "bytes": 7143,
+    "sha256": "8522104c64c1a2cb386e066753f10b0125767c870f2b6b89c5d8bf84328717ee"
+  },
+  {
+    "file": "leaf_pair_area.md",
+    "created_utc": "2026-12-03T15:59:37.912134+00:00",
+    "modified_utc": "2026-12-03T15:59:37.913144+00:00",
+    "bytes": 12310,
+    "sha256": "db1ac6556f4d87f402b70c86faf9f5567c3ae4083cae3924f6b7420472082059"
+  },
+  {
+    "file": "leaf_pair_core_model_results.json",
+    "created_utc": "2026-12-03T15:47:29.878635+00:00",
+    "modified_utc": "2026-12-03T15:47:29.878635+00:00",
+    "bytes": 368,
+    "sha256": "a08e872fa84b1ebe1bb620f3dd7f0d57dcaafd050f4414cbc197a1abf30808c4"
+  },
+  {
+    "file": "leaf_pair_core_route.md",
+    "created_utc": "2026-12-03T15:44:46.283796+00:00",
+    "modified_utc": "2026-12-03T16:14:32.818244+00:00",
+    "bytes": 12324,
+    "sha256": "06de8217a80a484b8e03c8132e5f0c30f41e70bfb12c081d7e313136e5d4e70a"
+  },
+  {
+    "file": "levy_graph_test_results.json",
+    "created_utc": "2026-12-02T21:26:36.341370+00:00",
+    "modified_utc": "2026-12-02T22:07:50.676298+00:00",
+    "bytes": 1029,
+    "sha256": "5ca8b832b2421590dffc0eef92931bab0bd88aad6ef10d35f022c06b700aaa75"
+  },
+  {
+    "file": "levy_reduction.md",
+    "created_utc": "2026-12-02T21:25:42.535132+00:00",
+    "modified_utc": "2026-12-02T22:07:47.131661+00:00",
+    "bytes": 10361,
+    "sha256": "55d50f574b8b9ffc5b53977710df5d5c66683d33c102eb3aedcb998d98e3089d"
+  },
+  {
+    "file": "marked_cosine_thin_window_results.json",
+    "created_utc": "2026-12-03T06:54:31.642434+00:00",
+    "modified_utc": "2026-12-03T06:54:31.645432+00:00",
+    "bytes": 7414,
+    "sha256": "c48577e89592a08e0533db04aab7f3778afeff8e028607ffd816ed543bb5f692"
+  },
+  {
+    "file": "marked_cosine_thin_windows.md",
+    "created_utc": "2026-12-03T06:51:19.893546+00:00",
+    "modified_utc": "2026-12-03T07:04:41.439549+00:00",
+    "bytes": 17587,
+    "sha256": "068d13205934cfaaed0bf5475fe2a4a3049ce3eef871b824df3569e1bbd5b555"
+  },
+  {
+    "file": "marked_fat_embedding.md",
+    "created_utc": "2026-12-03T16:08:51.394706+00:00",
+    "modified_utc": "2026-12-03T16:08:51.395704+00:00",
+    "bytes": 12475,
+    "sha256": "8d9a01791fca2d42f98a87dc4f44dd633e8c02b1b3dd4416fd26f7ea9d1892a2"
+  },
+  {
+    "file": "measurable_sheet_warning.md",
+    "created_utc": "2026-12-03T12:09:48.261438+00:00",
+    "modified_utc": "2026-12-03T12:09:48.261438+00:00",
+    "bytes": 2659,
+    "sha256": "7f4a7eefc6af7337cfad07761893a5f962e82e7ef80f7eded16379a29270384d"
+  },
+  {
+    "file": "one_parameter_cosine_window_results.json",
+    "created_utc": "2026-12-03T07:01:47.139294+00:00",
+    "modified_utc": "2026-12-03T07:01:47.141293+00:00",
+    "bytes": 6288,
+    "sha256": "22a93e9f968cbb95a197fd9bfbd2e35241018bf9dab0f9d538f5f6691fb0fb64"
+  },
+  {
+    "file": "pending_extension.md",
+    "created_utc": "2026-12-02T22:13:10.471333+00:00",
+    "modified_utc": "2026-12-02T23:21:22.749071+00:00",
+    "bytes": 8312,
+    "sha256": "f195aea8e956152d8a4afbd9bc833795fbb4e28f33f5b0af5668f55d79daa262"
+  },
+  {
+    "file": "peripheral_tree_core.md",
+    "created_utc": "2026-12-03T06:38:38.793056+00:00",
+    "modified_utc": "2026-12-03T07:33:47.384068+00:00",
+    "bytes": 8645,
+    "sha256": "1591b88b9bd04ba9b647cb66587d5c9ee27777b187486d6dc40be05031c68a93"
+  },
+  {
+    "file": "polynomial_equality_limits.md",
+    "created_utc": "2026-12-02T22:51:45.077944+00:00",
+    "modified_utc": "2026-12-02T22:51:45.078946+00:00",
+    "bytes": 4098,
+    "sha256": "c409143ac0c59c42dd54d59fdab127ecbe5b7c183e2616dedb86b487d0aa13e7"
+  },
+  {
+    "file": "polynomial_equality_test_results.json",
+    "created_utc": "2026-12-02T22:52:05.848992+00:00",
+    "modified_utc": "2026-12-02T22:52:05.848992+00:00",
+    "bytes": 99,
+    "sha256": "ffbf709f74a8b1d157132766197d3f5499dba3f362c409cf6c06017eb86ac0cf"
+  },
+  {
+    "file": "polynomial_phase_approximation_results.json",
+    "created_utc": "2026-12-03T13:22:44.165010+00:00",
+    "modified_utc": "2026-12-03T13:24:16.564376+00:00",
+    "bytes": 1433,
+    "sha256": "14bf75a43b2cb46a03dd32cf7ddeaabfcb7519b289393db7c5431abf5513e33f"
+  },
+  {
+    "file": "polynomial_phase_warning.md",
+    "created_utc": "2026-12-03T13:27:23.247257+00:00",
+    "modified_utc": "2026-12-03T13:32:45.345774+00:00",
+    "bytes": 8523,
+    "sha256": "13517525d53406939b315a6b73dc94cb11a2c10960524cdf399fb3a4ae244fb4"
+  },
+  {
+    "file": "proof_artifact_check.json",
+    "created_utc": "2026-12-03T19:24:04.249139+00:00",
+    "modified_utc": "2026-12-03T19:26:03.708912+00:00",
+    "bytes": 499,
+    "sha256": "79abb4ae89403155d15c6447fc8f9b01b7da130730dbab8c8043b04bfdcc8fec"
+  },
+  {
+    "file": "proof_audit.md",
+    "created_utc": "2026-12-03T19:21:35.937716+00:00",
+    "modified_utc": "2026-12-03T19:21:35.937716+00:00",
+    "bytes": 8138,
+    "sha256": "9f2cd33a0972673e0ff9903fbc87ceade506e685bdef974635e07347e1f04c9c"
+  },
+  {
+    "file": "proof_formatting_report.json",
+    "created_utc": "2026-12-03T19:12:55.612716+00:00",
+    "modified_utc": "2026-12-03T19:12:55.613715+00:00",
+    "bytes": 11420,
+    "sha256": "c3af94e145bb2b0214472bc0131f45efa3600ee13eaf91667f257a5e8d3b2141"
+  },
+  {
+    "file": "pushforward_model_results.json",
+    "created_utc": "2026-12-02T21:59:09.557313+00:00",
+    "modified_utc": "2026-12-02T21:59:09.558306+00:00",
+    "bytes": 4580,
+    "sha256": "aa5fb727e5d52b6886bc0ce64f61c6a33ecb14eb1c2b61392aa2fa851f7cf526"
+  },
+  {
+    "file": "pushforward_models.md",
+    "created_utc": "2026-12-02T21:59:06.017390+00:00",
+    "modified_utc": "2026-12-02T21:59:06.017390+00:00",
+    "bytes": 3582,
+    "sha256": "913171c338e037f9d78fc500870ed4ad813a7b0bdb91f60643ff1b7cc3a00749"
+  },
+  {
+    "file": "radial_base_balance_results.json",
+    "created_utc": "2026-12-03T12:34:09.840242+00:00",
+    "modified_utc": "2026-12-03T12:34:09.841234+00:00",
+    "bytes": 446,
+    "sha256": "2093398edbcd44b4525f523afa7c2e38b81dfd89ce75a4565e7451d1bdf19854"
+  },
+  {
+    "file": "radial_base_energy_balance.md",
+    "created_utc": "2026-12-03T12:30:14.856870+00:00",
+    "modified_utc": "2026-12-03T13:50:55.529989+00:00",
+    "bytes": 7954,
+    "sha256": "fbd37863648f2f9b0c8b36d126932bb04d1f3c0b9cb4e4a26838fddb9694264f"
+  },
+  {
+    "file": "radial_busemann_sandwich.md",
+    "created_utc": "2026-12-03T16:39:43.334842+00:00",
+    "modified_utc": "2026-12-03T16:48:48.803337+00:00",
+    "bytes": 5022,
+    "sha256": "8e8e7a8aa6a44ee16a7a31fc6015f12a06b83daa55d9fa151692f992b49da7ec"
+  },
+  {
+    "file": "radial_energy_route.md",
+    "created_utc": "2026-12-03T10:27:10.369714+00:00",
+    "modified_utc": "2026-12-03T11:27:53.156005+00:00",
+    "bytes": 7335,
+    "sha256": "37f61c4ab8637d701e62c84a556481fcbd869304580e54b4933d3c47ee6e46d0"
+  },
+  {
+    "file": "radial_resolution_ray.md",
+    "created_utc": "2026-12-03T09:50:37.753308+00:00",
+    "modified_utc": "2026-12-03T13:50:52.545194+00:00",
+    "bytes": 7687,
+    "sha256": "0c5fa22121614ec5156fb3e07d4e75f4a5ce33ebd358d827ebd897bafc270ed6"
+  },
+  {
+    "file": "radial_strebel_obstruction.md",
+    "created_utc": "2026-12-03T11:21:35.313071+00:00",
+    "modified_utc": "2026-12-03T11:33:30.040649+00:00",
+    "bytes": 8104,
+    "sha256": "77246dec01fac258a9a906ad2c499e4c81fc1c2880aec168e0553866f072f193"
+  },
+  {
+    "file": "record_orbit_boundary_growth.md",
+    "created_utc": "2026-12-03T18:34:58.416017+00:00",
+    "modified_utc": "2026-12-03T19:21:39.054937+00:00",
+    "bytes": 7587,
+    "sha256": "687f9fc8ecff09416f31ac91a9cb4902ab23f1da0cbe0837d6560589a1442895"
+  },
+  {
+    "file": "record_orbit_boundary_results.json",
+    "created_utc": "2026-12-03T18:52:42.444815+00:00",
+    "modified_utc": "2026-12-03T18:52:42.472846+00:00",
+    "bytes": 326,
+    "sha256": "a64ed5f0fcf95882f4b12324caa9693a77433b4cb7739fb4077c4d0d62ad2b94"
+  },
+  {
+    "file": "recurrent_graph_cutoffs.md",
+    "created_utc": "2026-12-03T05:21:59.106080+00:00",
+    "modified_utc": "2026-12-03T05:25:23.553291+00:00",
+    "bytes": 6834,
+    "sha256": "da4af236902e8020d571cad570967fa32e55c244b49d815228c22fa0bf06d1da"
+  },
+  {
+    "file": "relative_tree_energy_counterexample.md",
+    "created_utc": "2026-12-03T08:57:08.716147+00:00",
+    "modified_utc": "2026-12-03T08:57:08.716147+00:00",
+    "bytes": 5810,
+    "sha256": "0da1614a9e0bcea0f9f008e81831c4fd4d08afac257d1522bdda6e094dcedd9b"
+  },
+  {
+    "file": "relative_tree_energy_results.json",
+    "created_utc": "2026-12-03T08:57:34.262544+00:00",
+    "modified_utc": "2026-12-03T08:57:34.262544+00:00",
+    "bytes": 3246,
+    "sha256": "3bf82f35b91255efa98b448b25875480a8ff039082feedbef7a90c38432a5f3b"
+  },
+  {
+    "file": "render_evidence.py",
+    "created_utc": "2026-12-02T20:58:14.298822+00:00",
+    "modified_utc": "2026-12-02T20:58:14.298822+00:00",
+    "bytes": 1611,
+    "sha256": "a932842d8a91d3bc2139001552f320e784fb26bc6fc8c8bf5709fb215c67e16a"
+  },
+  {
+    "file": "research_checkpoint.md",
+    "created_utc": "2026-12-02T23:28:50.140900+00:00",
+    "modified_utc": "2026-12-03T19:21:45.583471+00:00",
+    "bytes": 76546,
+    "sha256": "33579b230f88b53f9331ade3e478eace29f00fef3692979a382d34554d228e82"
+  },
+  {
+    "file": "sandbox-write-check.txt",
+    "created_utc": "2026-12-02T20:41:44.823406+00:00",
+    "modified_utc": "2026-12-02T20:41:44.823406+00:00",
+    "bytes": 4,
+    "sha256": "19d8c9921b99c82d78c985136a5e28f6382011641fb6160c0c1a7573a402ea66"
+  },
+  {
+    "file": "slit_annulus_model.md",
+    "created_utc": "2026-12-03T00:31:41.340882+00:00",
+    "modified_utc": "2026-12-03T00:53:12.143687+00:00",
+    "bytes": 5155,
+    "sha256": "da5d3edd799e23cd14a573167a96ceb6174fc943905ff2c9f4ec573713fbd729"
+  },
+  {
+    "file": "slit_annulus_model_results.json",
+    "created_utc": "2026-12-03T00:31:53.352307+00:00",
+    "modified_utc": "2026-12-03T00:53:29.860490+00:00",
+    "bytes": 2635,
+    "sha256": "534275f342f7034f73f50669dfcce7a66c1e842aeb9c1b8520cbca1cb7e66b88"
+  },
+  {
+    "file": "strebel_directional_energy.md",
+    "created_utc": "2026-12-03T11:10:22.561848+00:00",
+    "modified_utc": "2026-12-03T11:10:22.562861+00:00",
+    "bytes": 8500,
+    "sha256": "7f58cdfb9f73fe8fb0a4e6514f3bf503768be97a4f24a62927ecffb82e5cbf02"
+  },
+  {
+    "file": "subharmonic_phase_rigidity.md",
+    "created_utc": "2026-12-03T13:09:30.726953+00:00",
+    "modified_utc": "2026-12-03T13:27:27.526320+00:00",
+    "bytes": 7370,
+    "sha256": "d371b52926b450dd0e5da98d41012f82dc5a445bfef4da14aefd40e8191223c3"
+  },
+  {
+    "file": "sublinear_modulus_reduction.md",
+    "created_utc": "2026-12-02T23:34:33.179673+00:00",
+    "modified_utc": "2026-12-03T03:02:35.144001+00:00",
+    "bytes": 7046,
+    "sha256": "746ebfcd642ed3fbabf1b5f4f1e7186185ed6fc14d6a1d90bdf020ff8a7cf4d4"
+  },
+  {
+    "file": "test_bounded_tree_competitors.py",
+    "created_utc": "2026-12-03T07:27:30.373731+00:00",
+    "modified_utc": "2026-12-03T07:27:30.374733+00:00",
+    "bytes": 7042,
+    "sha256": "d2e25c8186b2e2f528c1e330a70274e11a42220228dfd382f844b430f036f34f"
+  },
+  {
+    "file": "test_busemann_area_selection.py",
+    "created_utc": "2026-12-03T18:08:00.113136+00:00",
+    "modified_utc": "2026-12-03T18:08:00.114137+00:00",
+    "bytes": 4053,
+    "sha256": "9219cd5ed60768adfbae89fd29bf6dc4b5d3b2b41713f7ff8596be357a821cf2"
+  },
+  {
+    "file": "test_busemann_profile_models.py",
+    "created_utc": "2026-12-03T17:44:14.625917+00:00",
+    "modified_utc": "2026-12-03T17:44:14.625917+00:00",
+    "bytes": 6007,
+    "sha256": "105afccedb3e9286479a7ed36414290749ecf12d1f85eaf28f77756e1b2be1d4"
+  },
+  {
+    "file": "test_calculations.py",
+    "created_utc": "2026-12-02T21:00:41.939898+00:00",
+    "modified_utc": "2026-12-02T21:00:41.939898+00:00",
+    "bytes": 5546,
+    "sha256": "ec0499508609d82d17457b1a137a8a352670b6ce6d28a39bfb8ae8795df3f180"
+  },
+  {
+    "file": "test_critical_cosine_efficiency.py",
+    "created_utc": "2026-12-03T02:51:58.275667+00:00",
+    "modified_utc": "2026-12-03T03:16:49.876591+00:00",
+    "bytes": 4457,
+    "sha256": "0ab7bff6d156161d8987981786af11517ec93787f7228417a5bbf513ba45fb44"
+  },
+  {
+    "file": "test_critical_thin_efficiency.py",
+    "created_utc": "2026-12-03T04:54:31.984951+00:00",
+    "modified_utc": "2026-12-03T05:07:35.600441+00:00",
+    "bytes": 7551,
+    "sha256": "e7a5db99bdff546524c4faf2e912d281663ac7ac3573daaee2d02e095353177b"
+  },
+  {
+    "file": "test_cylinder_energy.py",
+    "created_utc": "2026-12-03T00:01:58.428180+00:00",
+    "modified_utc": "2026-12-03T01:48:41.160863+00:00",
+    "bytes": 8656,
+    "sha256": "2e1080448ef8287de632194154626b4b1e03cf4ad9739a6e2a76061999beeb5b"
+  },
+  {
+    "file": "test_degenerating_exponential_family.py",
+    "created_utc": "2026-12-02T22:49:59.630010+00:00",
+    "modified_utc": "2026-12-03T03:00:55.477368+00:00",
+    "bytes": 4015,
+    "sha256": "f6cb495b90b1a530e7d017232e638a8e6c5cdd52fc845de7a5f15e0d0e9d69c2"
+  },
+  {
+    "file": "test_directional_energy.py",
+    "created_utc": "2026-12-03T11:23:22.221095+00:00",
+    "modified_utc": "2026-12-03T11:23:22.221095+00:00",
+    "bytes": 7292,
+    "sha256": "e42c40c4b6f151efc62656fa608be0c8c8297b9a2c0ff6a1173e84622dab35ba"
+  },
+  {
+    "file": "test_displacement_first_variation.py",
+    "created_utc": "2026-12-03T09:30:03.608882+00:00",
+    "modified_utc": "2026-12-03T09:30:03.609880+00:00",
+    "bytes": 4049,
+    "sha256": "d1d62239034d32031c41d704332092e7209d5119db5c7421ff54bfbb1071c985"
+  },
+  {
+    "file": "test_four_mark_detectors.py",
+    "created_utc": "2026-12-03T02:17:49.912535+00:00",
+    "modified_utc": "2026-12-03T02:17:49.912535+00:00",
+    "bytes": 4447,
+    "sha256": "bd87361c5a4440c890568821b9c77662293e38076d66c4a8b7ebbd31e4b0fda5"
+  },
+  {
+    "file": "test_global_extremal_gradient.py",
+    "created_utc": "2026-12-03T15:03:41.768969+00:00",
+    "modified_utc": "2026-12-03T15:03:41.769965+00:00",
+    "bytes": 3929,
+    "sha256": "51c58fa7843a9de9d18557b8641a91409573730d192b95c6920397d4a9ef83cc"
+  },
+  {
+    "file": "test_invariant_density_calibration.py",
+    "created_utc": "2026-12-03T13:46:45.593511+00:00",
+    "modified_utc": "2026-12-03T13:46:45.595525+00:00",
+    "bytes": 5217,
+    "sha256": "6cff3301050dcf8483a993f02224cf84c8c2bbb77fbed45dfae6bd7ce9f7b8e4"
+  },
+  {
+    "file": "test_leaf_pair_core_models.py",
+    "created_utc": "2026-12-03T15:46:55.319679+00:00",
+    "modified_utc": "2026-12-03T15:46:55.319679+00:00",
+    "bytes": 6523,
+    "sha256": "b1e81dac8e5f4a4ff6c3975183d9a4de0104ee03be95ef2ae8cef0a2bb780b9e"
+  },
+  {
+    "file": "test_levy_graphs.py",
+    "created_utc": "2026-12-02T21:26:32.522748+00:00",
+    "modified_utc": "2026-12-02T22:07:44.568463+00:00",
+    "bytes": 7918,
+    "sha256": "d8e70bd7603dd8c7ecceda969f569599c01196f2d9f858d2488d9314f9ca2ccd"
+  },
+  {
+    "file": "test_marked_cosine_thin_windows.py",
+    "created_utc": "2026-12-03T06:54:01.245049+00:00",
+    "modified_utc": "2026-12-03T06:54:01.245049+00:00",
+    "bytes": 8981,
+    "sha256": "4cd1835a5a8d28ccae66cbf0ad0fd31447476b61d7939830524383427089b594"
+  },
+  {
+    "file": "test_one_parameter_cosine_windows.py",
+    "created_utc": "2026-12-03T07:01:39.871555+00:00",
+    "modified_utc": "2026-12-03T07:01:39.871555+00:00",
+    "bytes": 6087,
+    "sha256": "be3051c130fe39ed08c19314250b2d4c661ca3f7de48779a2de39a7b51036e6d"
+  },
+  {
+    "file": "test_polynomial_equality_limits.py",
+    "created_utc": "2026-12-02T22:51:48.078198+00:00",
+    "modified_utc": "2026-12-02T22:52:00.288141+00:00",
+    "bytes": 2710,
+    "sha256": "3cf315e05dc988ca87bab928fd9369880d2c6f975decac8325f45151b4537504"
+  },
+  {
+    "file": "test_polynomial_phase_approximation.py",
+    "created_utc": "2026-12-03T13:22:35.598465+00:00",
+    "modified_utc": "2026-12-03T13:24:11.079285+00:00",
+    "bytes": 4246,
+    "sha256": "de8791d042348178c7cbe254db1af239eb0d10c636990f2893d38bf8d470408c"
+  },
+  {
+    "file": "test_pushforward_models.py",
+    "created_utc": "2026-12-02T21:59:03.214699+00:00",
+    "modified_utc": "2026-12-02T21:59:03.214699+00:00",
+    "bytes": 4123,
+    "sha256": "5e10db26cd372a67edecef4edd52b0964acfe23315738afc76e8d3cc38d1e68c"
+  },
+  {
+    "file": "test_radial_base_balance.py",
+    "created_utc": "2026-12-03T12:34:04.477731+00:00",
+    "modified_utc": "2026-12-03T12:34:04.477731+00:00",
+    "bytes": 5381,
+    "sha256": "24df7a90e440baf89890fb1a1880fd93e0d9a89a2fe05c2adf7ad597d1cfb19d"
+  },
+  {
+    "file": "test_record_orbit_boundary.py",
+    "created_utc": "2026-12-03T18:52:32.647599+00:00",
+    "modified_utc": "2026-12-03T18:52:32.648592+00:00",
+    "bytes": 3542,
+    "sha256": "e0c249fdcce17ea03b0d9b53175c4b5ae63802a6b0d0dc98ae65e9b12fafe4d0"
+  },
+  {
+    "file": "test_relative_tree_energy.py",
+    "created_utc": "2026-12-03T08:57:15.190209+00:00",
+    "modified_utc": "2026-12-03T08:57:15.191208+00:00",
+    "bytes": 4101,
+    "sha256": "e82a522fe1411a3f4ec3b6fa72d27c349f80a3be7fa8a542340413c856ef3cdd"
+  },
+  {
+    "file": "test_report.txt",
+    "created_utc": "2026-12-02T21:00:48.204418+00:00",
+    "modified_utc": "2026-12-02T21:00:48.205422+00:00",
+    "bytes": 2090,
+    "sha256": "4c222de7eebda00b97137433d75550b8debac42d09218823aee7e1d46435ce73"
+  },
+  {
+    "file": "test_slit_annulus_model.py",
+    "created_utc": "2026-12-03T00:31:45.786620+00:00",
+    "modified_utc": "2026-12-03T00:53:20.436479+00:00",
+    "bytes": 5060,
+    "sha256": "d39fd006bf86ca80a6d5183e91759c10aade1bf8a02d837e0a0bf5911d177716"
+  },
+  {
+    "file": "test_tree_cutoffs.py",
+    "created_utc": "2026-12-03T06:40:40.559176+00:00",
+    "modified_utc": "2026-12-03T06:40:40.559176+00:00",
+    "bytes": 4404,
+    "sha256": "4ebeaffa5e6badb91d9571a0729fca00364c5a39035d8f25cc0485a4e791c539"
+  },
+  {
+    "file": "test_uniquely_ergodic_profile.py",
+    "created_utc": "2026-12-03T14:22:38.007640+00:00",
+    "modified_utc": "2026-12-03T14:22:38.007640+00:00",
+    "bytes": 4274,
+    "sha256": "2ea11ab5e64ea1248699b65c3624abd28e2eb4fcb2fb83c96b278088a4965bf1"
+  },
+  {
+    "file": "thin_geodesic_rigidity.md",
+    "created_utc": "2026-12-03T05:51:51.047320+00:00",
+    "modified_utc": "2026-12-03T05:58:05.246553+00:00",
+    "bytes": 7498,
+    "sha256": "65169cd5cc02205a4a92409dd736385690ecf8036c0727520c7dd1f392824c7e"
+  },
+  {
+    "file": "thin_models_to_cylinders.md",
+    "created_utc": "2026-12-03T05:57:56.166419+00:00",
+    "modified_utc": "2026-12-03T05:59:24.623505+00:00",
+    "bytes": 7200,
+    "sha256": "abf362438c8ac69ceef87299e0d25aa2fbd17a704dd2be27b500b0945e79a13d"
+  },
+  {
+    "file": "transcendental_thurston_proof.md",
+    "created_utc": "2026-12-03T18:56:35.697661+00:00",
+    "modified_utc": "2026-12-03T19:25:59.340876+00:00",
+    "bytes": 68528,
+    "sha256": "3580211b6196727ccbed4f6a89e612c563a6da3d0e862a132545b07f831e391c"
+  },
+  {
+    "file": "tree_cutoff_results.json",
+    "created_utc": "2026-12-03T06:40:48.325361+00:00",
+    "modified_utc": "2026-12-03T06:40:48.326364+00:00",
+    "bytes": 1218,
+    "sha256": "3ab6d457367bcacc8391b23b76086fe93043eaef5b907ae427e23995aa59dd43"
+  },
+  {
+    "file": "tree_valued_cutoffs.md",
+    "created_utc": "2026-12-03T05:28:09.450524+00:00",
+    "modified_utc": "2026-12-03T07:33:51.653988+00:00",
+    "bytes": 6300,
+    "sha256": "70f8cad2930fb6dfab007fbd3a26fc49b3a0686531edc1d03d038c298a550067"
+  },
+  {
+    "file": "twisted_multicurve_energy.md",
+    "created_utc": "2026-12-03T01:41:21.153696+00:00",
+    "modified_utc": "2026-12-03T02:04:23.687963+00:00",
+    "bytes": 8978,
+    "sha256": "4ad037b7ede1e181454248d36f48abc2b0b8c4a108aa51277101b47a558c772d"
+  },
+  {
+    "file": "uniform_target_contraction.md",
+    "created_utc": "2026-12-02T22:20:34.929521+00:00",
+    "modified_utc": "2026-12-02T23:20:43.386265+00:00",
+    "bytes": 14075,
+    "sha256": "4b477c12d1b582f33fb65151e729f1ed3d61bf5631257a885ad2bbd2dc27ff77"
+  },
+  {
+    "file": "uniquely_ergodic_profile_results.json",
+    "created_utc": "2026-12-03T14:22:46.719929+00:00",
+    "modified_utc": "2026-12-03T14:22:46.722946+00:00",
+    "bytes": 1909,
+    "sha256": "d6a8436d2315ca2ffaa8244d5b24ed2501a26cb04173e24872a73c43a7259a57"
+  },
+  {
+    "file": "uniquely_ergodic_radial_exclusion.md",
+    "created_utc": "2026-12-03T16:14:24.877611+00:00",
+    "modified_utc": "2026-12-03T16:14:24.878610+00:00",
+    "bytes": 4573,
+    "sha256": "83e1a5a80ca85bbe1e36e470f3db9b42b41c8845e92ad3758bc96f0709587a6d"
+  },
+  {
+    "file": "uniquely_ergodic_radial_profile.md",
+    "created_utc": "2026-12-03T14:09:52.388945+00:00",
+    "modified_utc": "2026-12-03T16:16:36.636109+00:00",
+    "bytes": 8572,
+    "sha256": "f72127d89eb8cdcf050ec3e97c0ba5a7b54b84e9f5564ac668691b78b89430f8"
+  },
+  {
+    "file": "univalent_chain_reduction.md",
+    "created_utc": "2026-12-03T01:20:38.635438+00:00",
+    "modified_utc": "2026-12-03T01:20:38.636436+00:00",
+    "bytes": 11511,
+    "sha256": "ac04715c9cc4634ee1dd0bfd43df9476c6b766933d8b973c9198702b53c3fb29"
+  },
+  {
+    "file": "variational_displacement_reduction.md",
+    "created_utc": "2026-12-03T09:19:11.879526+00:00",
+    "modified_utc": "2026-12-03T09:50:41.717158+00:00",
+    "bytes": 12078,
+    "sha256": "e6494bd5f061b4e29c799d0a1e9e104d83a48ff61f493057b9bb5c1a833b3eda"
+  },
+  {
+    "file": "verify_proof_artifacts.py",
+    "created_utc": "2026-12-03T19:24:00.543545+00:00",
+    "modified_utc": "2026-12-03T19:24:00.543545+00:00",
+    "bytes": 1740,
+    "sha256": "c31c2be74098abe5a94638367017cb106e4d6644b2cb2f79e240cd2681cb67d1"
+  }
+]

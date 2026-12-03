@@ -1,0 +1,54 @@
+{
+  "product_models": [
+    {
+      "component_distance": 1.0,
+      "component_area": 0.01831563888873418,
+      "horizontal_energy": 1.1170196443478784,
+      "vertical_energy": 0.9841631132879322,
+      "product_defect": 0.09932953078518683
+    },
+    {
+      "component_distance": 2.0,
+      "component_area": 0.00033546262790251185,
+      "horizontal_energy": 1.0179801762608316,
+      "vertical_energy": 0.9996706815844508,
+      "product_defect": 0.01764493664212497
+    },
+    {
+      "component_distance": 4.0,
+      "component_area": 1.1253517471925912e-07,
+      "horizontal_energy": 1.0003353500927277,
+      "vertical_energy": 0.9999998875025766,
+      "product_defect": 0.0003352375575783974
+    },
+    {
+      "component_distance": 6.0,
+      "component_area": 3.775134544279098e-11,
+      "horizontal_energy": 1.000006144174602,
+      "vertical_energy": 0.9999999999622489,
+      "product_defect": 6.144136850637326e-06
+    },
+    {
+      "component_distance": 8.0,
+      "component_area": 1.2664165549094176e-14,
+      "horizontal_energy": 1.000000112535162,
+      "vertical_energy": 0.9999999999999873,
+      "product_defect": 1.1253514939092801e-07
+    },
+    {
+      "component_distance": 10.0,
+      "component_area": 4.248354255291589e-18,
+      "horizontal_energy": 1.0000000020611537,
+      "vertical_energy": 1.0,
+      "product_defect": 2.061153613941849e-09
+    }
+  ],
+  "scope": "The affine half-plane maps check metric factors and signs. The second calculation is a disconnected product model, not a connected-surface or entire-map counterexample.",
+  "half_plane_cases": 600,
+  "maximum_relative_forward_profile_error": 3.1086244689504383e-15,
+  "maximum_relative_reciprocal_profile_error": 3.1086244689504383e-15,
+  "maximum_distance_offset_error": 2.6645352591003757e-15,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0
+}

@@ -1,0 +1,262 @@
+Local auxiliary checks added in the latest research continuation.
+
+python results\test_degenerating_exponential_family.py
+  5 tests passed.
+  Root residuals and the finite postsingular portrait were checked.
+  The local derivative was compared with symmetric finite differences
+  in three complex directions at four parameter values.
+  Direct entire-function evaluations were checked for moderate k.
+  Deep-annulus growth and decreasing fixed-point derivative norms were checked.
+  A fixed-map ray was checked for new source annuli with sublinear growth.
+
+python results\test_polynomial_equality_limits.py
+  2 tests passed.
+  Exact integer Chebyshev identities checked for degrees 1 through 40.
+  1,788 admissible ramification-count states checked.
+
+The calculation script
+  python results\degenerating_exponential_family.py
+saved degenerating_exponential_results.json.
+The polynomial test script saved polynomial_equality_test_results.json.
+
+The combined auxiliary count is 30 passing tests, including the 23
+previously recorded checks. These tests do not establish the remaining
+realization implication or the unproved annular-efficiency claim.
+
+Subsequent continuation:
+
+python results\test_cylinder_energy.py
+  6 tests passed. Exact periods, compact primitive tails, energy of
+  both cap collars, the torus double-lift factor, Schwarz-Pick signs,
+  sheared-cylinder transverse periods, and arbitrary-twist errors.
+
+python results\test_slit_annulus_model.py
+  3 tests passed. The slit and spiral-slit models preserve norm and
+  have the stated heights and phases, but fail global single-valued
+  extension. They are not counterexamples to the entire-map theorem.
+
+python results\test_four_mark_detectors.py
+  2 tests passed. Exhaustive edge-detection checks for 3,018 laminar
+  families with three to six finite markings: 9,189 edge checks.
+  Exact rational energy checks for 20,480 primitive torus slopes
+  and period matrices, including very thin and highly sheared tori.
+
+python results\test_critical_cosine_efficiency.py
+  2 tests passed. An explicit cosine push-forward was compared with
+  truncated sums over all inverse branches and an analytic tail bound.
+  The limiting degree-two pullback/push-forward identities, target
+  scaling factor, signs, and O(epsilon^2) pointwise errors were checked.
+  The L1 norm limit is proved in critical_cosine_efficiency.md rather
+  than inferred from these finite samples.
+
+The exponential test file was then rerun after adding the fixed-target,
+unbounded-twist path. All 6 tests pass. The new case keeps the target
+configuration constant, checks |1-u_n| without cancellation error,
+and verifies logarithmic source-annulus growth. Its displacement is
+unbounded, so it does not test or refute the single-orbit estimate (U).
+
+The critical-cosine file was rerun after adding an odd-numerator
+comparison. All 3 tests pass. In this model all inverse-branch pairs
+cancel exactly, despite symmetric finite pole locations and mass
+concentration at the critical point. Coefficient symmetry is essential.
+
+Current combined auxiliary count: 45 passing tests. They do not
+formally verify the geometric proofs or resolve the general task.
+
+Later continuation:
+
+python results\test_critical_thin_efficiency.py
+  3 tests passed; the latest run after the elliptic-norm check took
+  2.142 seconds.
+  Exact even/odd monomial pushforward formulas were compared with sums
+  over every root, for degrees 1 through 9 in three complex directions.
+  Maximum relative error: 2.2163e-15.
+  The local product conjugacy for pi*cos(z) at -pi was checked directly,
+  including the positive quadratic and negative relative quartic signs.
+  Maximum relative conjugacy error: 1.7149e-16.
+  Log-polar midpoint integration checked the annular comparison and
+  degree 2,4,8 efficiencies for log(R/r)=2,5,10,20,40. The model L1
+  error stayed below 14.612 while the annular norm grew linearly.
+
+  An initial arbitrary assertion of >0.98 efficiency for degree 8 at
+  log(R/r)=40 failed: the calculated value is 0.97499854. This did not
+  contradict the claimed O(1/log(R/r)) limit. The test was corrected
+  to check the derived L1-error lower bound and convergence rate instead
+  of imposing that unsupported finite-scale threshold. The value is
+  reported in the derivation and JSON output. No proof uses quadrature
+  as a substitute for an analytic estimate.
+
+  A subsequent independent calculation gives the exact source norm
+  4*K(exp(-2L))*K(1-exp(-2L)), with elliptic parameter convention.
+  The numerical test now compares midpoint integration against that
+  identity and uses the identity for reported pushforward efficiencies.
+  The exact-formula degree-eight,L=40 value is about 0.974878. Midpoint
+  quadrature had underestimated the source norm by about 0.04336.
+  Its role remains a cross-check; the uniform-in-iterate entire-map
+  norm estimate is proved by the annular L1 comparison.
+
+The new example uses an actual postsingularly finite entire function,
+but the four poles are not postsingular and have infinite forward
+orbits. Its uniform efficiency is not a counterexample to task.md.
+Current combined auxiliary count: 48 passing tests.
+
+Subsequent fixed-tree and marked cosine checks:
+
+- python results/test_tree_cutoffs.py: 3 tests passed in 0.115 s.
+  12,000 tripod cases verify the radial inequality and equivariance
+  for nontrivial point-stabilizing transports. An exact line-network
+  problem with a reflection loop has full energy 4b^2 and finite-
+  support energy 4b^2+2b^2/(R+1). A translation without a fixed point
+  explicitly violates the inapplicable cutoff inequality.
+
+- python results/test_marked_cosine_thin_windows.py: 5 tests passed
+  in 2.575 s. Checks include the actual postsingular portrait,
+  marked inverse branches, full cosine pushforwards with analytic
+  tail estimates, direct plane norm quadrature, torus-period norms,
+  bounded displacement and fixed-iterate efficiency. Plane quadrature
+  relative errors ranged from -0.000262 to -0.001593. The greatest
+  complete-branch discrepancy was about 1.25e-10, within the tail
+  bounds. The period-derivative comparison differed by at most
+  about 1.10e-10. These diagnostics supplement the analytic derivation.
+
+- python results/test_one_parameter_cosine_windows.py: 3 tests passed
+  in 0.061 s. These check the stricter family lambda*cos(z), the
+  three merging residues, full branch sums with tail bounds, and
+  the exact thin-window formulas in the stable epsilon coordinate.
+
+Current combined auxiliary count: 59 passing tests. The new examples
+are realized and move away from the pinching boundary. Their nearly
+unit derivative norms do not constitute an obstruction or a
+counterexample to task.md. The general sufficiency statement remains
+unproved here.
+
+- python results/test_bounded_tree_competitors.py: 3 tests passed
+  in 0.171 s. These compare every edge before and after closing gaps
+  in the core radii, for 600 line-tree bundles and 600 tripod bundles.
+  Core transports include translations with no common fixed point;
+  outside transports fix their designated center. Loops are included.
+  The tests verify that no edge distance increases, that at most n
+  gaps are closed, and that every final radius is <=n*L. An exact
+  zero-energy chain illustrates the necessary dependence on core size.
+
+Current combined auxiliary count: 62 passing tests. The uniform
+tree-bundle and fixed graph normalization results are analytic
+lemmas; the tests check examples and edge cases, not the full
+characterization theorem.
+
+- python results/test_relative_tree_energy.py: 3 tests passed in
+  0.018 s. Direct finite-path linear systems agree with the energy
+  formula to maximum relative error 2.1660120943146182e-16. Forty-two
+  exact rational checks verify the uniform additive bound. Positive
+  energies at four support radii demonstrate divergent relative
+  errors. This graph model is not an entire-map counterexample.
+
+- python results/test_displacement_first_variation.py: 2 tests passed
+  in 0.009 s. The endpoint-covector formula agrees with independent
+  central differences in 450 half-plane affine-map examples; the
+  greatest absolute covector error is 5.69478657401015e-10. Separate
+  inward/outward examples check the half-log factor and signs, and
+  show why small gradient alone is weaker than global minimality.
+
+Current combined auxiliary count: 67 passing tests. The variational
+reduction leaves closed annular transfer unproved. No complete proof
+or counterexample to the general characterization has been obtained.
+
+Directional-energy checks: python results\test_directional_energy.py
+4 tests passed in 0.285 seconds; 0 failures and 0 errors.
+Independent triangular finite-element maximum relative error: 1.7484980555613938e-14.
+Strip averaging, 600 tripod barycenter transport bounds, and exact rational
+minors for the grouped-profile warning also passed.
+Current total: 71 passing auxiliary tests. These do not verify the full theorem.
+
+Radial-base calibration checks: python results\test_radial_base_balance.py
+2 tests passed in 0.764 seconds; 0 failures and 0 errors.
+1,200 complex-coefficient cases check the intersection calibration.
+900 linear quasiconformal cases check candidate energies and area bounds.
+Maximum candidate-energy absolute error: 5.684341886080802e-14.
+Current total: 73 passing auxiliary tests. The general theorem is unresolved.
+
+Polynomial phase diagnostic: python results\test_polynomial_phase_approximation.py
+1 test passed in 0.081 seconds. Boundary fitting is checked at 3,600
+independent interior points on two disks. The final degree-36 polynomial
+has tested relative root error 7.825533279608767e-8 and basis condition
+number 31.21023636226143. The phase defect is at floating-point precision.
+Historical failure: degree 20 gave error 8.50504023140184e-5, exceeding
+the 2e-7 threshold. The final test retains that threshold, increases
+degree, and uses a better-conditioned exact polynomial basis.
+Current total: 74 passing auxiliary tests. No main-theorem verification.
+
+Invariant-density calibration: python results\test_invariant_density_calibration.py
+2 tests passed in 0.340 seconds. In 1,000 finite cyclic-cover models,
+the maximum error in projecting an invariant source probability to
+the uniform target probability was 7.771561172376096e-16. The largest
+covector-error/bound ratio was 0.4472110478505899. A two-component
+model has zero directional defect but L1 distance 0.6 from uniform
+target density, demonstrating why the ergodicity condition matters.
+These are finite measure/projection checks, not entire-map examples.
+Current total: 76 passing auxiliary tests. The full theorem is unresolved.
+
+Uniquely ergodic profile diagnostics: python results\test_uniquely_ergodic_profile.py
+2 tests passed in 0.137 seconds. There are 600 affine half-plane checks
+of the half-log distance, profile scale a^m, reciprocal companion rate,
+and the global vertical extremal-length inequality. A separate exact
+two-component product identity shows how almost equality can coexist
+with large displacement on a component whose area tends to zero.
+These auxiliary metric/product models are not entire-map realizations.
+Current total: 78 passing auxiliary tests. The full theorem is unresolved.
+
+Global extremal-gradient diagnostics: python results\test_global_extremal_gradient.py
+2 tests passed in 0.566 seconds. There are 3,000 checks of the
+cosh/sinh energy remainder and exact optimized product, including
+the two endpoint signs. There are 1,200 affine half-plane covector
+checks using independent central differences in unit Teichmuller
+speed. The maximum gradient error is 2.2788548825758426e-11.
+These are scalar and metric checks, not entire-map realizations.
+Current total: 80 passing auxiliary tests. The full theorem is unresolved.
+
+Leaf-pair core models: python results\test_leaf_pair_core_models.py
+2 tests passed in 0.852 seconds. There are 5,400 cone comparisons
+between independently computed flat-geodesic Manhattan lengths
+and distances in the two leaf-tree stars; maximum absolute error
+3.197442310920451e-14. The singular cone links have no four-sector
+product rectangle through their vertex. An exhaustive 4-by-4
+grid calculation checks 1,110 connected convex-fiber cores and
+7,168 missing-point quadrant assertions.
+These do not numerically verify the generic-leaf area argument.
+Current total: 82 passing auxiliary tests. The full theorem is unresolved.
+
+Busemann-profile models: python results\test_busemann_profile_models.py
+3 tests passed in 1.425 seconds. The 2,000 half-plane time-shift
+checks have maximum identity error 5.276808072381752e-15. A curved
+unit-speed Euclidean path has finite distance offset but transverse
+displacement 220.80618645996685 at time 1e7, so no fellow-travelling
+claim is hidden in the metric lemma. There are 2,500 nonnegative
+matrix/detour checks, maximum inequality violation
+8.881784197001252e-16. A reducible Perron example records the lack
+of a strictly positive left vector on a positive right support.
+Current total: 85 passing auxiliary tests. The full theorem is unresolved.
+
+Busemann component areas: python results\test_busemann_area_selection.py
+1 test passed in 0.834 seconds on 16 weighted Lp smooth-max models,
+with powers 16, 64, 256, 1024, and 4096. Zero limiting desired
+areas are included. Maximum final area L1 error is
+0.0032953641028310634; coefficient error 0.0012442167467854315;
+stationarity residual 3.6794567215281404e-7. This is a finite
+convex-model diagnostic, not a Teichmuller-space computation.
+Current total: 86 passing auxiliary tests. The full theorem is unresolved.
+
+Final record-orbit diagnostics: python results/test_record_orbit_boundary.py
+2 tests passed in 0.154 seconds. Exact half-plane maps z -> a*z+i*c
+check the record-predecessor limits, the supremum's invariance, and the
+metric-infimum-operator offset. The a=1 case checks that the lower
+spectral bound is >=1, with equality allowed.
+Maximum finite-record approximation error: 4.0000001311213396e-8.
+Maximum operator-offset error: 2.7755575615628914e-15.
+Maximum violation of either tested inequality: 0.
+Results: record_orbit_boundary_results.json.
+
+Final cumulative total: 88 passing auxiliary tests. The general proof
+is now assembled in transcendental_thurston_proof.md and audited in
+proof_audit.md. Its validity is an analytic matter; these diagnostics
+are not an automated verification of the theorem. Earlier unresolved
+status statements in this cumulative report are historical.

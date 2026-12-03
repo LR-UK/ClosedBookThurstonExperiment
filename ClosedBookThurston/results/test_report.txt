@@ -1,0 +1,20 @@
+test_annulus_excludes_degenerate_and_punctured_cases (__main__.MathematicalChecks.test_annulus_excludes_degenerate_and_punctured_cases) ... ok
+test_approximating_fixed_points_escape (__main__.MathematicalChecks.test_approximating_fixed_points_escape) ... ok
+test_covering_modulus_inverse_degree_from_radii (__main__.MathematicalChecks.test_covering_modulus_inverse_degree_from_radii) ... ok
+test_cycle_with_degree_two_has_spectral_radius_below_one (__main__.MathematicalChecks.test_cycle_with_degree_two_has_spectral_radius_below_one) ... ok
+test_degree_one_cycle_includes_equality_threshold (__main__.MathematicalChecks.test_degree_one_cycle_includes_equality_threshold) ... ok
+test_matrix_indices_match_hubbard_diagram (__main__.MathematicalChecks.test_matrix_indices_match_hubbard_diagram) ... ok
+test_modulus_is_scale_invariant (__main__.MathematicalChecks.test_modulus_is_scale_invariant) ... ok
+test_nonfinite_covering_components_cannot_be_entered_as_degrees (__main__.MathematicalChecks.test_nonfinite_covering_components_cannot_be_entered_as_degrees) ... ok
+test_power_covering_orientation_and_degree (__main__.MathematicalChecks.test_power_covering_orientation_and_degree) ... ok
+test_reducible_perron_vector_may_have_zero_coordinate (__main__.MathematicalChecks.test_reducible_perron_vector_may_have_zero_coordinate) ... ok
+test_series_modulus_with_gaps (__main__.MathematicalChecks.test_series_modulus_with_gaps) ... ok
+test_translation_has_no_fixed_point (__main__.MathematicalChecks.test_translation_has_no_fixed_point) ... ok
+test_translation_has_no_uniform_factor_below_one (__main__.MathematicalChecks.test_translation_has_no_uniform_factor_below_one) ... ok
+test_translation_orbit_escapes_with_logarithmic_distance (__main__.MathematicalChecks.test_translation_orbit_escapes_with_logarithmic_distance) ... ok
+test_translation_strictly_decreases_sampled_distances (__main__.MathematicalChecks.test_translation_strictly_decreases_sampled_distances) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.006s
+
+OK

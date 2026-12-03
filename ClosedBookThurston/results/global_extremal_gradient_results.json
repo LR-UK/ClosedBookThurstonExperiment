@@ -1,0 +1,11 @@
+{
+  "half_plane_cases": 1200,
+  "maximum_central_difference_gradient_error": 2.2788548825758426e-11,
+  "energy_cases": 3000,
+  "maximum_remainder_over_t_squared": 0.9999996694427375,
+  "maximum_sharp_optimization_error": 5.568462357885551e-16,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "scope": "Scalar energy inequalities and affine half-plane models only."
+}

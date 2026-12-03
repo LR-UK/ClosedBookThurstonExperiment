@@ -1,0 +1,12 @@
+{
+  "qc_calibration_cases": 900,
+  "maximum_candidate_energy_absolute_error": 5.684341886080802e-14,
+  "maximum_measure_difference_to_bound_ratio": 0.8347831086846985,
+  "smallest_nontrivial_measure_bound": 2.8457747410964085e-06,
+  "root_bound_cases": 1200,
+  "maximum_difference_to_bound_ratio": 0.8896916721035748,
+  "phase_pairing_countermodel_intersection": 0.7071067811865475,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0
+}

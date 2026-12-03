@@ -1,0 +1,45 @@
+{
+  "tripod_cases": 12000,
+  "largest_normalized_T3_excess": -6.551710883418585e-06,
+  "largest_radial_equivariance_error": 0.0,
+  "no_fixed_point_countercheck": {
+    "original_edge_length": 0.0,
+    "cutoff_edge_length": 1.0,
+    "inapplicable_T3_rhs": 0.0
+  },
+  "reflection_loop_boundary_problems": [
+    {
+      "R": 1,
+      "finite_energy": 14.45,
+      "exact_energy": 14.45,
+      "full_infimum": 11.559999999999999
+    },
+    {
+      "R": 2,
+      "finite_energy": 13.486666666666665,
+      "exact_energy": 13.486666666666665,
+      "full_infimum": 11.559999999999999
+    },
+    {
+      "R": 5,
+      "finite_energy": 12.523333333333332,
+      "exact_energy": 12.523333333333332,
+      "full_infimum": 11.559999999999999
+    },
+    {
+      "R": 12,
+      "finite_energy": 12.004615384615382,
+      "exact_energy": 12.004615384615382,
+      "full_infimum": 11.559999999999999
+    },
+    {
+      "R": 30,
+      "finite_energy": 11.746451612903224,
+      "exact_energy": 11.746451612903224,
+      "full_infimum": 11.559999999999999
+    }
+  ],
+  "tests_run": 3,
+  "successful": true,
+  "scope": "Fixed-graph auxiliary checks only; no realization theorem verified."
+}

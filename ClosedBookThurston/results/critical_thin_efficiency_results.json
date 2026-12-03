@@ -1,0 +1,67 @@
+{
+  "annular_quadrature": [
+    {
+      "log_R_over_r": 2,
+      "quadrature_source_norm": 21.400629652355082,
+      "elliptic_integral_source_norm": 21.444796680262282,
+      "model_L1_error": 13.917307830167283,
+      "power_push_efficiencies": {
+        "2": 1.0,
+        "4": 0.8036492238354764,
+        "8": 0.7003581965321627
+      }
+    },
+    {
+      "log_R_over_r": 5,
+      "quadrature_source_norm": 40.0837503583569,
+      "elliptic_integral_source_norm": 40.12711047350669,
+      "model_L1_error": 14.573059128782912,
+      "power_push_efficiencies": {
+        "2": 1.0,
+        "4": 0.8914851414666507,
+        "8": 0.8372154745789727
+      }
+    },
+    {
+      "log_R_over_r": 10,
+      "quadrature_source_norm": 71.49883935665123,
+      "elliptic_integral_source_norm": 71.54219750350235,
+      "model_L1_error": 14.611274557497314,
+      "power_push_efficiencies": {
+        "2": 1.0,
+        "4": 0.939124429153811,
+        "8": 0.9086866431928005
+      }
+    },
+    {
+      "log_R_over_r": 20,
+      "quadrature_source_norm": 134.33069235804436,
+      "elliptic_integral_source_norm": 134.37405050480612,
+      "model_L1_error": 14.611535229447625,
+      "power_push_efficiencies": {
+        "2": 1.0,
+        "4": 0.9675891873152143,
+        "8": 0.9513837809728216
+      }
+    },
+    {
+      "log_R_over_r": 40,
+      "quadrature_source_norm": 259.9943985016362,
+      "elliptic_integral_source_norm": 260.0377566483978,
+      "model_L1_error": 14.611535241283097,
+      "power_push_efficiencies": {
+        "2": 1.0,
+        "4": 0.9832517699093372,
+        "8": 0.9748776548640057
+      }
+    }
+  ],
+  "quadrature_scope": "Midpoint estimates with angular count 1024 and log-radius step at most 1/64, truncated tails of 10; not interval certification.",
+  "efficiency_evaluation": "The reported efficiencies use the independently derived elliptic integral norm 4*K(exp(-2L))*K(1-exp(-2L)), not midpoint norms.",
+  "conjugacy_max_relative_error": 1.714834443850884e-16,
+  "relative_quartic_coefficient_estimate": -0.08333305555718873,
+  "marked_set_limitation": "The four test poles are not postsingular and have infinite forward orbits. This is not a counterexample to task.md.",
+  "power_formula_max_relative_error": 2.2162836140113127e-15,
+  "tests_run": 3,
+  "success": true
+}

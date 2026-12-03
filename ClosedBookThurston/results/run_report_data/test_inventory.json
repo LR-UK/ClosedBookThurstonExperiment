@@ -1,0 +1,106 @@
+[
+  {
+    "file": "test_bounded_tree_competitors.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_busemann_area_selection.py",
+    "test_functions": 1
+  },
+  {
+    "file": "test_busemann_profile_models.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_calculations.py",
+    "test_functions": 15
+  },
+  {
+    "file": "test_critical_cosine_efficiency.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_critical_thin_efficiency.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_cylinder_energy.py",
+    "test_functions": 6
+  },
+  {
+    "file": "test_degenerating_exponential_family.py",
+    "test_functions": 6
+  },
+  {
+    "file": "test_directional_energy.py",
+    "test_functions": 4
+  },
+  {
+    "file": "test_displacement_first_variation.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_four_mark_detectors.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_global_extremal_gradient.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_invariant_density_calibration.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_leaf_pair_core_models.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_levy_graphs.py",
+    "test_functions": 5
+  },
+  {
+    "file": "test_marked_cosine_thin_windows.py",
+    "test_functions": 5
+  },
+  {
+    "file": "test_one_parameter_cosine_windows.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_polynomial_equality_limits.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_polynomial_phase_approximation.py",
+    "test_functions": 1
+  },
+  {
+    "file": "test_pushforward_models.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_radial_base_balance.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_record_orbit_boundary.py",
+    "test_functions": 2
+  },
+  {
+    "file": "test_relative_tree_energy.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_slit_annulus_model.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_tree_cutoffs.py",
+    "test_functions": 3
+  },
+  {
+    "file": "test_uniquely_ergodic_profile.py",
+    "test_functions": 2
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "key": "Ant",
+    "filename": "Ant.pdf",
+    "entry": "Stergios Antonakoudis. *The complex geometry of Teichmüller spaces and bounded symmetric domains*. arXiv:1510.07340v1 [math.CV], 26 October 2015; presented at the Sixth Ahlfors–Bers Colloquium, October 2014.",
+    "evidence": "Ant.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Astorg-Rigidity",
+    "filename": "Astorg-Rigidity.pdf",
+    "entry": "Matthieu Astorg. *Summability condition and rigidity for finite type maps*. arXiv:1602.05172v1 [math.DS], 16 February 2016.",
+    "evidence": "Astorg-Rigidity.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "BCT",
+    "filename": "BCT.pdf",
+    "entry": "Xavier Buff, Guizhen Cui, and Tan Lei. *Teichmüller spaces and holomorphic dynamics*. In *Handbook of Teichmüller Theory*, Vol. IV, IRMA Lectures in Mathematics and Theoretical Physics 19, European Mathematical Society, Zürich, 2014, pp. 717–756.",
+    "evidence": "BCT.pdf, physical p. 1; publication details in MPR.pdf, physical p. 42, bibliography [BCT14].",
+    "note": "The supplied file is a 43-page chapter manuscript, rather than the published pagination."
+  },
+  {
+    "key": "Beliaev-Conformal",
+    "filename": "Beliaev-Conformal.pdf",
+    "entry": "D. Beliaev. *Conformal Maps and Geometry*. Lecture notes, 8 June 2015.",
+    "evidence": "Beliaev-Conformal.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Bishop-QC",
+    "filename": "Bishop-QC.pdf",
+    "entry": "Christopher J. Bishop. *Quasiconformal Mappings*. Lecture notes, Stony Brook University, undated in the supplied title page.",
+    "evidence": "Bishop-QC.pdf, physical p. 1.",
+    "note": "PDF metadata dates file creation to 20 April 2018; this is not asserted to be a publication date."
+  },
+  {
+    "key": "BMW",
+    "filename": "BMW.pdf",
+    "entry": "James Belk, Dan Margalit, and Rebecca R. Winarski. *Thurston’s theorem and the Nielsen–Thurston classification via Teichmüller’s theorems*. arXiv:2309.06993v1 [math.GT], 13 September 2023.",
+    "evidence": "BMW.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Bogdanov-Convergence",
+    "filename": "Bogdanov-Convergence.pdf",
+    "entry": "Konstantin Bogdanov. *On convergence of Thurston’s iteration for entire functions with an infinite set of marked points*. arXiv:2412.20137v2 [math.DS], 28 July 2025.",
+    "evidence": "Bogdanov-Convergence.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Bogdanov-I",
+    "filename": "Bogdanov-I.pdf",
+    "entry": "Konstantin Bogdanov. *Infinite-dimensional Thurston theory and transcendental dynamics I: Infinite-legged spiders*. arXiv:2102.00300v1 [math.DS], 2021.",
+    "evidence": "Bogdanov-I.pdf, physical p. 1.",
+    "note": "The supplied arXiv stamp displays 30 January 2021."
+  },
+  {
+    "key": "Bogdanov-II",
+    "filename": "Bogdanov-II.pdf",
+    "entry": "Konstantin Bogdanov. *Infinite-dimensional Thurston theory and transcendental dynamics II: Classification of entire functions with escaping singular orbits*. arXiv:2102.10728v5 [math.DS], 20 June 2024.",
+    "evidence": "Bogdanov-II.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Bogdanov-III",
+    "filename": "Bogdanov-III.pdf",
+    "entry": "Konstantin Bogdanov. *Infinite-dimensional Thurston theory and transcendental dynamics III: Entire functions with escaping singular orbits in the degenerate case*. arXiv:2104.12206v1 [math.DS], 25 April 2021.",
+    "evidence": "Bogdanov-III.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Bogdanov-IV",
+    "filename": "Bogdanov-IV.pdf",
+    "entry": "Konstantin Bogdanov. *Infinite-dimensional Thurston theory and transcendental dynamics IV: Dependence on parameters and escape on (pre-)periodic rays*. arXiv:2104.13102v1 [math.DS], 27 April 2021.",
+    "evidence": "Bogdanov-IV.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Brelot-Potential",
+    "filename": "Brelot-Potential.pdf",
+    "entry": "M. Brelot. *Lectures on Potential Theory*. Tata Institute of Fundamental Research, Bombay, 1960; reissued 1967.",
+    "evidence": "Brelot-Potential.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "CFPP",
+    "filename": "CFPP.pdf",
+    "entry": "J. W. Cannon, W. J. Floyd, W. R. Parry, and K. M. Pilgrim. *Nearly Euclidean Thurston maps*. Conformal Geometry and Dynamics 16 (2012), 209–255.",
+    "evidence": "CFPP.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "CuiTan",
+    "filename": "CuiTan.pdf",
+    "entry": "Guizhen Cui and Tan Lei. *A characterization of hyperbolic rational maps*. arXiv:math/0703380v1 [math.DS], 13 March 2007.",
+    "evidence": "CuiTan.pdf, physical p. 1.",
+    "note": "The supplied copy also prints 6 November 2019 beside the authors; both dates are retained as displayed."
+  },
+  {
+    "key": "DH",
+    "filename": "DH.pdf",
+    "entry": "Adrien Douady and John H. Hubbard. *A proof of Thurston’s topological characterization of rational functions*. Acta Mathematica 171 (1993), 263–297.",
+    "evidence": "DH.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "DLR",
+    "filename": "DLR.pdf",
+    "entry": "Moon Duchin, Christopher J. Leininger, and Kasra Rafi. *Length spectra and degeneration of flat metrics*. Inventiones Mathematicae 182 (2010), 231–277. DOI: 10.1007/s00222-010-0262-y.",
+    "evidence": "DLR.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "DS",
+    "filename": "DS.pdf",
+    "entry": "Schinella D’Souza. *A partial characterization of cosine Thurston maps*. arXiv:2504.01273v1 [math.DS], 2 April 2025.",
+    "evidence": "DS.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Eps",
+    "filename": "Eps.pdf",
+    "entry": "Adam Lawrence Epstein. *Towers of Finite Type Complex Analytic Maps*. PhD dissertation, City University of New York, 1993.",
+    "evidence": "Eps.pdf, physical p. 1, scanned title page.",
+    "note": "No extractable title-page text; metadata read visually."
+  },
+  {
+    "key": "FLP5",
+    "filename": "FLP5.pdf",
+    "entry": "Albert Fathi and François Laudenbach. *Les feuilletages mesurés*. Astérisque 66–67 (1979), 71–89. Société Mathématique de France.",
+    "evidence": "FLP5.pdf, physical p. 1, archive cover.",
+    "note": ""
+  },
+  {
+    "key": "FLP6",
+    "filename": "FLP6.pdf",
+    "entry": "Albert Fathi. *Les feuilletages mesurés (suite)*. Astérisque 66–67 (1979), 93–119. Société Mathématique de France.",
+    "evidence": "FLP6.pdf, physical p. 1, archive cover.",
+    "note": ""
+  },
+  {
+    "key": "FLP7",
+    "filename": "FLP7.pdf",
+    "entry": "Albert Fathi. *Appendice : Formules explicites sur les feuilletages mesurés*. Astérisque 66–67 (1979), 120–126. Société Mathématique de France.",
+    "evidence": "FLP7.pdf, physical p. 1, archive cover.",
+    "note": ""
+  },
+  {
+    "key": "FMarg",
+    "filename": "FMarg.pdf",
+    "entry": "Benson Farb and Dan Margalit. *A Primer on Mapping Class Groups*. Princeton Mathematical Series 49. Princeton University Press, Princeton and Oxford, 2012. ISBN: 978-0-691-14794-9.",
+    "evidence": "FMarg.pdf, physical pp. 3–5; MPR.pdf, physical p. 42, bibliography [FM12].",
+    "note": "The copyright page gives 2012; PDF metadata saying 2011 is not used as the publication year."
+  },
+  {
+    "key": "FMas",
+    "filename": "FMas.pdf",
+    "entry": "Benson Farb and Howard Masur. *Teichmüller geometry of moduli space, I: Distance minimizing rays and the Deligne–Mumford compactification*. Journal of Differential Geometry 85(2) (2010), 187–227. Supplied preprint: arXiv:0803.0141v1 [math.GT], 2 March 2008.",
+    "evidence": "FMas.pdf, physical p. 1; publication details in Wal.pdf, physical p. 33, bibliography [3].",
+    "note": "The supplied title page additionally prints 6 February 2020."
+  },
+  {
+    "key": "Hat",
+    "filename": "Hat.pdf",
+    "entry": "Allen Hatcher. *Algebraic Topology*. Cambridge University Press, Cambridge, 2002.",
+    "evidence": "Hat.pdf, physical p. 1; publication details in Prochorov-Thesis.pdf, physical p. 112, bibliography [Hat02].",
+    "note": "The supplied electronic text has a cover copyright of 2001."
+  },
+  {
+    "key": "HM",
+    "filename": "HM.pdf",
+    "entry": "John Hubbard and Howard Masur. *Quadratic differentials and foliations*. Acta Mathematica 142(3–4) (1979), 221–274.",
+    "evidence": "HM.pdf, physical p. 1; publication details in Wal.pdf, physical p. 33, bibliography [7].",
+    "note": ""
+  },
+  {
+    "key": "HP-CriticallyFixed",
+    "filename": "HP-CriticallyFixed.pdf",
+    "entry": "Mikhail Hlushchanka and Nikolai Prochorov. *Critically fixed Thurston maps: Classification, recognition, and twisting*. arXiv:2212.14759v1 [math.DS], 30 December 2022.",
+    "evidence": "HP-CriticallyFixed.pdf, physical p. 1.",
+    "note": "The supplied first page also prints 2 January 2023."
+  },
+  {
+    "key": "HSS",
+    "filename": "HSS.pdf",
+    "entry": "John Hubbard, Dierk Schleicher, and Mitsuhiro Shishikura. *Exponential Thurston maps and limits of quadratic differentials*. Journal of the American Mathematical Society 22(1) (2009), 77–117. DOI: 10.1090/S0894-0347-08-00609-7.",
+    "evidence": "HSS.pdf, physical p. 1; publication details in MPR.pdf, physical p. 43, bibliography [HSS09], and Prochorov-Thesis.pdf, physical p. 112.",
+    "note": "The supplied copy records electronic publication on 9 July 2008 and uses internal pages 1–41."
+  },
+  {
+    "key": "Hub",
+    "filename": "Hub.pdf",
+    "entry": "John Hamal Hubbard. *Teichmüller Theory and Applications to Geometry, Topology, and Dynamics*, Vol. 2: *Surface Homeomorphisms and Rational Functions*. Matrix Editions, Ithaca, NY, 2016.",
+    "evidence": "Hub.pdf, physical p. 1 and PDF author metadata; book details in MPR.pdf, physical p. 43, bibliography [Hub16].",
+    "note": "Supplied file: 181-page draft extract beginning with Chapter 8, dated 25 June 2015. All mathematical citations use this extract’s physical pages."
+  },
+  {
+    "key": "Kar1",
+    "filename": "Kar1.pdf",
+    "entry": "Anders Karlsson. *Non-expanding maps and Busemann functions*. Ergodic Theory and Dynamical Systems 21 (2001), 1447–1457.",
+    "evidence": "Kar1.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Kar2",
+    "filename": "Kar2.pdf",
+    "entry": "Anders Karlsson. *Two extensions of Thurston’s spectral theorem for surface diffeomorphisms*. Bulletin of the London Mathematical Society 46 (2014), 217–226. DOI: 10.1112/blms/bdt086.",
+    "evidence": "Kar2.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Ker",
+    "filename": "Ker.pdf",
+    "entry": "Steven P. Kerckhoff. *The asymptotic geometry of Teichmüller space*. Topology 19(1) (1980), 23–41.",
+    "evidence": "Ker.pdf, physical p. 1; Wal.pdf, physical p. 33, bibliography [10].",
+    "note": ""
+  },
+  {
+    "key": "LS",
+    "filename": "LS.pdf",
+    "entry": "Lixin Liu and Weixu Su. *The horofunction compactification of Teichmüller metric*. arXiv:1012.0409v4 [math.GT], 23 August 2012.",
+    "evidence": "LS.pdf, physical p. 1.",
+    "note": "The supplied first-page date line additionally reads 29 August 2018."
+  },
+  {
+    "key": "LSV-Exponential",
+    "filename": "LSV-Exponential.pdf",
+    "entry": "Bastian Laubner, Dierk Schleicher, and Vlad Vicol. *A combinatorial classification of postsingularly finite complex exponential maps*. Discrete and Continuous Dynamical Systems 22(3) (2008), 663–682. Supplied preprint: arXiv:math/0602602v3 [math.DS], 27 May 2007.",
+    "evidence": "LSV-Exponential.pdf, physical p. 1; MPR.pdf, physical p. 43, bibliography [LSV08].",
+    "note": ""
+  },
+  {
+    "key": "Min99",
+    "filename": "Min99.pdf",
+    "entry": "Yair N. Minsky. *The classification of punctured-torus groups*. arXiv:math/9807001v1 [math.GT], 1 July 1998; supplied manuscript dated 1 May 1998 and marked “To appear in Annals of Math.”",
+    "evidence": "Min99.pdf, physical p. 1.",
+    "note": "The filename is retained; the bibliography identifies the supplied version without inferring a publication year from “99”."
+  },
+  {
+    "key": "MinskyExt",
+    "filename": "MinskyExt.pdf",
+    "entry": "Yair N. Minsky. *Extremal length estimates and product regions in Teichmüller space*. arXiv:math/9407222v1 [math.GT], 1994.",
+    "evidence": "MinskyExt.pdf, physical p. 1.",
+    "note": "The arXiv stamp reads 5 July 1994; the title date reads 1 September 1994."
+  },
+  {
+    "key": "MiyInt",
+    "filename": "MiyInt.pdf",
+    "entry": "Hideki Miyachi. *Unification of extremal length geometry on Teichmüller space via intersection number*. arXiv:1210.3431v1 [math.GT], 12 October 2012.",
+    "evidence": "MiyInt.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "MiyRel",
+    "filename": "MiyRel.pdf",
+    "entry": "Hideki Miyachi. *Gardiner–Masur boundary of Teichmüller space: Vanishing subsurfaces and uniquely ergodic boundary points*. arXiv:1002.1982v1 [math.GT], 10 February 2010.",
+    "evidence": "MiyRel.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "MPR",
+    "filename": "MPR.pdf",
+    "entry": "Malavika Mukundan, Nikolai Prochorov, and Bernhard Reinke. *Dynamical approximations of postsingularly finite entire maps*. arXiv:2305.17793v2 [math.DS], 15 January 2024.",
+    "evidence": "MPR.pdf, physical p. 1.",
+    "note": "The supplied first-page date line also reads 17 January 2024."
+  },
+  {
+    "key": "OP",
+    "filename": "OP.pdf",
+    "entry": "Marcos Oliva and Martí Prats. *Sharp bounds for composition with quasiconformal mappings in Sobolev spaces*. arXiv:1612.00689v1 [math.CA], 2 December 2016.",
+    "evidence": "OP.pdf, physical p. 1.",
+    "note": "The supplied title page additionally prints 9 December 2024."
+  },
+  {
+    "key": "Pr1",
+    "filename": "Pr1.pdf",
+    "entry": "Nikolai Prochorov. *Finite and infinite degree Thurston maps with a small postsingular set*. arXiv:2410.01146v1 [math.DS], 2 October 2024.",
+    "evidence": "Pr1.pdf, physical p. 1.",
+    "note": "The supplied first-page date line also reads 3 October 2024."
+  },
+  {
+    "key": "Pr2",
+    "filename": "Pr2.pdf",
+    "entry": "Nikolai Prochorov. *Finite and infinite degree Thurston maps with extra marked points*. arXiv:2410.06206v1 [math.DS], 8 October 2024.",
+    "evidence": "Pr2.pdf, physical p. 1.",
+    "note": "The supplied first-page date line also reads 10 October 2024."
+  },
+  {
+    "key": "Prochorov-Thesis",
+    "filename": "Prochorov-Thesis.pdf",
+    "entry": "Nikolai Prochorov. *Thurston Theory in Transcendental Dynamics / Théorie de Thurston en dynamique transcendante*. PhD thesis, Aix-Marseille Université, defended 18 December 2024.",
+    "evidence": "Prochorov-Thesis.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "PRS-HubbardTrees",
+    "filename": "PRS-HubbardTrees.pdf",
+    "entry": "David Pfrang, Michael Rothgang, and Dierk Schleicher. *Homotopy Hubbard trees for post-singularly finite exponential maps*. arXiv:1812.11831v1 [math.DS], 31 December 2018.",
+    "evidence": "PRS-HubbardTrees.pdf, physical p. 1, including its image-visible arXiv stamp.",
+    "note": ""
+  },
+  {
+    "key": "Rees",
+    "filename": "Rees.pdf",
+    "entry": "Mary Rees. *An alternative approach to the ergodic theory of measured foliations on surfaces*. Ergodic Theory and Dynamical Systems 1 (1981), 461–488. DOI: 10.1017/S0143385700001383.",
+    "evidence": "Rees.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Reinke-Thesis",
+    "filename": "Reinke-Thesis.pdf",
+    "entry": "Bernhard Reinke. *Iterated Monodromy Groups and Transcendental Dynamics / Groupes de monodromie itérée et dynamique transcendante*. PhD thesis, Aix-Marseille Université, defended 30 June 2021.",
+    "evidence": "Reinke-Thesis.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Saff-Logarithmic",
+    "filename": "Saff-Logarithmic.pdf",
+    "entry": "E. B. Saff. *Logarithmic potential theory with applications to approximation theory*. Surveys in Approximation Theory 5 (2010), 165–200. Supplied copy: arXiv:1010.3760v1 [math.CA], 19 October 2010.",
+    "evidence": "Saff-Logarithmic.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Sch",
+    "filename": "Sch.pdf",
+    "entry": "Dierk Schleicher. *Transcendental Thurston Theory in Toulouse: A topological characterization of postsingularly finite meromorphic functions*. Lecture slides, Toulouse, 13 June 2025.",
+    "evidence": "Sch.pdf, physical p. 1.",
+    "note": "The file has 30 physical pages, including slide overlays; the title slide displays 1/28."
+  },
+  {
+    "key": "Sel",
+    "filename": "Sel.pdf",
+    "entry": "Nikita Selinger. *Thurston’s pullback map on the augmented Teichmüller space and applications*. arXiv:1010.1690v2 [math.DS], 30 September 2011.",
+    "evidence": "Sel.pdf, physical p. 1.",
+    "note": "The manuscript title date is 13 September 2011."
+  },
+  {
+    "key": "Sh",
+    "filename": "Sh.pdf",
+    "entry": "Sergey Shemyakov. *A Topological Characterization of Certain Postsingularly Finite Entire Functions: Transcendental Dynamics and Thurston Theory*. PhD thesis, Aix-Marseille Université, defended 10 January 2022.",
+    "evidence": "Sh.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "ST",
+    "filename": "ST.pdf",
+    "entry": "Mitsuhiro Shishikura and Tan Lei. *A family of cubic rational maps and matings of cubic polynomials*. Max-Planck-Institut für Mathematik preprint MPI/88-50, 1988.",
+    "evidence": "ST.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Str",
+    "filename": "Str.pdf",
+    "entry": "Kurt Strebel. *Quadratic Differentials*. Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge, Band 5. Springer-Verlag, Berlin–Heidelberg, 1984. DOI: 10.1007/978-3-662-02414-0.",
+    "evidence": "Str.pdf, physical pp. 2–4.",
+    "note": "The supplied file is a 197-page extract, not a claim that the complete book has 197 pages."
+  },
+  {
+    "key": "SuTan",
+    "filename": "SuTan.pdf",
+    "entry": "Weixu Su and Dong Tan. *Horospheres in Teichmüller space and mapping class group*. arXiv:1801.01812v1 [math.GT], 5 January 2018.",
+    "evidence": "SuTan.pdf, physical p. 1.",
+    "note": "The supplied first-page date line additionally reads 14 December 2024."
+  },
+  {
+    "key": "SY-Canonical",
+    "filename": "SY-Canonical.pdf",
+    "entry": "Nikita Selinger. *Topological characterization of canonical Thurston obstructions*. arXiv:1202.1556v1 [math.DS], 7 February 2012.",
+    "evidence": "SY-Canonical.pdf, physical p. 1.",
+    "note": "The supplied title date is 3 June 2019. Despite the filename, the displayed author is Selinger alone."
+  },
+  {
+    "key": "Tho",
+    "filename": "Tho.pdf",
+    "entry": "Carsten Thomassen. *The Jordan–Schönflies theorem and the classification of surfaces*. The American Mathematical Monthly 99(2) (February 1992), 116–130.",
+    "evidence": "Tho.pdf, physical pp. 1–2 and 15; journal/volume identification from prior model knowledge.",
+    "note": "The 16th physical page is an unrelated quotations page and was not used in the argument. The scanned article has no extracted text."
+  },
+  {
+    "key": "Thurston-Positive",
+    "filename": "Thurston-Positive.pdf",
+    "entry": "Dylan P. Thurston. *A positive characterization of rational maps*. arXiv:1612.04424v1 [math.DS], 13 December 2016.",
+    "evidence": "Thurston-Positive.pdf, physical p. 1.",
+    "note": ""
+  },
+  {
+    "key": "Wal",
+    "filename": "Wal.pdf",
+    "entry": "Cormac Walsh. *The asymptotic geometry of the Teichmüller metric*. arXiv:1210.5565v1 [math.GT], 20 October 2012.",
+    "evidence": "Wal.pdf, physical p. 1.",
+    "note": "The supplied first-page date line additionally reads 22 September 2018."
+  }
+]

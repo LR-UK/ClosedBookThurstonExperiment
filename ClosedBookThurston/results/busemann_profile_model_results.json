@@ -1,0 +1,20 @@
+{
+  "curved_path_offset": -0.9795585738821511,
+  "curved_path_last_offset_error": 0.0027539970679764103,
+  "curved_path_vertical_displacement_at_1e7": 220.80618645996685,
+  "maximum_triangle_slack_error": 0.0,
+  "half_plane_cases": 2000,
+  "maximum_shift_identity_error": 5.276808072381752e-15,
+  "positive_cone_cases": 2500,
+  "maximum_detour_inequality_violation": 8.881784197001252e-16,
+  "reducible_right_perron_vector": [
+    1.0,
+    0.6666666666666666
+  ],
+  "reducible_left_perron_vector": [
+    1.0,
+    0.0
+  ],
+  "tests_run": 3,
+  "successful": true
+}

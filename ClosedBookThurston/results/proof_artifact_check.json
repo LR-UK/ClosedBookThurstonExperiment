@@ -1,0 +1,21 @@
+{
+  "scope": "Artifact integrity only; not a mathematical proof checker.",
+  "passed": true,
+  "numbered_equations": 59,
+  "lines": 1512,
+  "words": 9383,
+  "reference_files_present": [
+    "Ant.pdf",
+    "Beliaev-Conformal.pdf",
+    "DLR.pdf",
+    "HSS.pdf",
+    "Hat.pdf",
+    "Hub.pdf",
+    "MPR.pdf",
+    "MinskyExt.pdf",
+    "MiyInt.pdf",
+    "Prochorov-Thesis.pdf",
+    "Wal.pdf"
+  ],
+  "proof_sha256": "3580211b6196727ccbed4f6a89e612c563a6da3d0e862a132545b07f831e391c"
+}

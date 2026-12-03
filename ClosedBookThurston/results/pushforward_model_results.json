@@ -1,0 +1,206 @@
+{
+  "tests_run": 3,
+  "successful": true,
+  "sine_series_samples": [
+    {
+      "n": 1,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.6366197723675814,
+      "absolute_error": 3.1401849173675503e-16,
+      "absolute_tail_bound": 6.391486119421092e-08,
+      "cutoff": 4000
+    },
+    {
+      "n": 1,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.6366197723675814,
+      "absolute_error": 2.797157557069881e-16,
+      "absolute_tail_bound": 3.351292299024485e-08,
+      "cutoff": 4000
+    },
+    {
+      "n": 1,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.6366197723675814,
+      "absolute_error": 4.041272810440265e-16,
+      "absolute_tail_bound": 5.8176547075872166e-08,
+      "cutoff": 4000
+    },
+    {
+      "n": 2,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 2.9401761050675195e-16,
+      "absolute_tail_bound": 1.2782972238842183e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 2,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 5.772814710497937e-16,
+      "absolute_tail_bound": 6.70258459804897e-08,
+      "cutoff": 4000
+    },
+    {
+      "n": 2,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 3.1653417120880507e-16,
+      "absolute_tail_bound": 1.1635309415174433e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 3,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.2122065907891938,
+      "absolute_error": 1.2412670766236366e-16,
+      "absolute_tail_bound": 1.9174458358263275e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 3,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.2122065907891938,
+      "absolute_error": 8.241981404827489e-16,
+      "absolute_tail_bound": 1.0053876897073456e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 3,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.2122065907891938,
+      "absolute_error": 7.575797802392804e-16,
+      "absolute_tail_bound": 1.745296412276165e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 4,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 1.2764176178079308e-15,
+      "absolute_tail_bound": 2.5565944477684366e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 4,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 1.13371705780431e-15,
+      "absolute_tail_bound": 1.340516919609794e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 4,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 9.108797547815817e-16,
+      "absolute_tail_bound": 2.3270618830348866e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 7,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.09094568176679733,
+      "absolute_error": 1.3668035872266427e-15,
+      "absolute_tail_bound": 4.4740402835947644e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 7,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.09094568176679733,
+      "absolute_error": 1.9595742293114144e-15,
+      "absolute_tail_bound": 2.3459046093171397e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 7,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.09094568176679733,
+      "absolute_error": 1.450876090234879e-15,
+      "absolute_tail_bound": 4.0723582953110517e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 8,
+      "w": [
+        0.2,
+        0.3
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 2.825584921392454e-16,
+      "absolute_tail_bound": 5.113188895536873e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 8,
+      "w": [
+        1.4,
+        0.7
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 2.2224732454537136e-15,
+      "absolute_tail_bound": 2.681033839219588e-07,
+      "cutoff": 4000
+    },
+    {
+      "n": 8,
+      "w": [
+        -0.4,
+        0.5
+      ],
+      "coefficient": 0.0,
+      "absolute_error": 1.5114821510370897e-15,
+      "absolute_tail_bound": 4.654123766069773e-07,
+      "cutoff": 4000
+    }
+  ],
+  "maximum_series_error": 2.2224732454537136e-15,
+  "limitation": "Explicit model checks; not a verification of the general analytic compactness argument or realization theorem"
+}

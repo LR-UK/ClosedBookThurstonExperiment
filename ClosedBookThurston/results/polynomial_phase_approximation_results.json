@@ -1,0 +1,46 @@
+{
+  "source_coefficient": "1/(z*(z-1)*(z-2))",
+  "disk_centers": [
+    "i",
+    "-i"
+  ],
+  "disk_radius": 0.22,
+  "independent_validation_points": 3600,
+  "maximum_branch_ratio_distance_from_one": 0.5687434508010583,
+  "fits": [
+    {
+      "degree": 4,
+      "relative_root_error": 0.0987789725083114,
+      "weighted_phase_defect": 0.002216979378891683,
+      "fit_condition_number": 1.3977599367275102
+    },
+    {
+      "degree": 12,
+      "relative_root_error": 0.0029041338838499964,
+      "weighted_phase_defect": 8.559810809509896e-07,
+      "fit_condition_number": 2.8631354235518764
+    },
+    {
+      "degree": 20,
+      "relative_root_error": 8.505040236863921e-05,
+      "weighted_phase_defect": 4.713812859780142e-10,
+      "fit_condition_number": 6.202850328583382
+    },
+    {
+      "degree": 28,
+      "relative_root_error": 2.558706399069824e-06,
+      "weighted_phase_defect": 3.0359022740741956e-13,
+      "fit_condition_number": 13.815796090436516
+    },
+    {
+      "degree": 36,
+      "relative_root_error": 7.825533279608767e-08,
+      "weighted_phase_defect": 2.2338752871234695e-16,
+      "fit_condition_number": 31.21023636226143
+    }
+  ],
+  "scope": "Two-disk illustration only. No full-plane numerical approximation, postsingular portrait, fixed marking count, or pushforward norm equality is asserted.",
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0
+}

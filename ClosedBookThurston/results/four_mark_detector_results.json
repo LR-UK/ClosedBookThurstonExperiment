@@ -1,0 +1,27 @@
+{
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "checks": {
+    "tree_enumeration": {
+      "3": {
+        "families": 4,
+        "edge_checks": 3
+      },
+      "4": {
+        "families": 26,
+        "edge_checks": 40
+      },
+      "5": {
+        "families": 236,
+        "edge_checks": 550
+      },
+      "6": {
+        "families": 2752,
+        "edge_checks": 8596
+      }
+    },
+    "primitive_slope_checks": 20480
+  },
+  "scope": "Finite detector and exact energy checks; not a theorem verifier."
+}

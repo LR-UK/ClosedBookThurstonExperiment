@@ -1,0 +1,33 @@
+{
+  "purpose": "Auxiliary finite search for counterexamples to the nesting graph lemma",
+  "scope": "Four laminar families; all 65536 directed graphs on each family",
+  "families": {
+    "chain": {
+      "patterns_examined": 65536,
+      "compatible_patterns": 192,
+      "cyclic_components_checked": 204,
+      "maximum_cycle_length": 1
+    },
+    "two_children": {
+      "patterns_examined": 65536,
+      "compatible_patterns": 285,
+      "cyclic_components_checked": 300,
+      "maximum_cycle_length": 2
+    },
+    "separate_chains": {
+      "patterns_examined": 65536,
+      "compatible_patterns": 225,
+      "cyclic_components_checked": 206,
+      "maximum_cycle_length": 2
+    },
+    "disjoint": {
+      "patterns_examined": 65536,
+      "compatible_patterns": 625,
+      "cyclic_components_checked": 696,
+      "maximum_cycle_length": 4
+    }
+  },
+  "tests_run": 5,
+  "successful": true,
+  "limitation": "Does not construct entire maps or establish the analytic sufficiency implication"
+}

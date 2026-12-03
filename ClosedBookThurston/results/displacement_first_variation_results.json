@@ -1,0 +1,105 @@
+{
+  "affine_map_cases": 450,
+  "maximum_covector_finite_difference_error": 5.69478657401015e-10,
+  "vertical_examples": [
+    {
+      "slope": 1.0,
+      "shift": 1.0,
+      "height": 3.0,
+      "displacement": 0.14384103622589048,
+      "gradient_norm": 0.24999999999999994,
+      "outward": true
+    },
+    {
+      "slope": 1.0,
+      "shift": 1.0,
+      "height": 10.0,
+      "displacement": 0.04765508990216243,
+      "gradient_norm": 0.0909090909090908,
+      "outward": true
+    },
+    {
+      "slope": 1.0,
+      "shift": 1.0,
+      "height": 1000.0,
+      "displacement": 0.0004997501665417666,
+      "gradient_norm": 0.0009990009990010207,
+      "outward": true
+    },
+    {
+      "slope": 1.0,
+      "shift": 1.0,
+      "height": 10000000.0,
+      "displacement": 4.999999750000016e-08,
+      "gradient_norm": 9.999999003953533e-08,
+      "outward": true
+    },
+    {
+      "slope": 0.5,
+      "shift": 1.0,
+      "height": 3.0,
+      "displacement": 0.09116077839697731,
+      "gradient_norm": 0.40000000000000013,
+      "outward": false
+    },
+    {
+      "slope": 0.5,
+      "shift": 1.0,
+      "height": 10.0,
+      "displacement": 0.2554128118829953,
+      "gradient_norm": 0.16666666666666677,
+      "outward": false
+    },
+    {
+      "slope": 0.5,
+      "shift": 1.0,
+      "height": 1000.0,
+      "displacement": 0.34557458894863613,
+      "gradient_norm": 0.001996007984032041,
+      "outward": false
+    },
+    {
+      "slope": 0.5,
+      "shift": 1.0,
+      "height": 10000000.0,
+      "displacement": 0.3465734902799827,
+      "gradient_norm": 1.9999995996203816e-07,
+      "outward": false
+    },
+    {
+      "slope": 2.0,
+      "shift": 1.0,
+      "height": 3.0,
+      "displacement": 0.42364893019360184,
+      "gradient_norm": 0.14285714285714285,
+      "outward": true
+    },
+    {
+      "slope": 2.0,
+      "shift": 1.0,
+      "height": 10.0,
+      "displacement": 0.37096867236468867,
+      "gradient_norm": 0.04761904761904759,
+      "outward": true
+    },
+    {
+      "slope": 2.0,
+      "shift": 1.0,
+      "height": 1000.0,
+      "displacement": 0.34682352780079817,
+      "gradient_norm": 0.0004997501249375848,
+      "outward": true
+    },
+    {
+      "slope": 2.0,
+      "shift": 1.0,
+      "height": 10000000.0,
+      "displacement": 0.34657361527997205,
+      "gradient_norm": 4.9999997666745624e-08,
+      "outward": true
+    }
+  ],
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0
+}

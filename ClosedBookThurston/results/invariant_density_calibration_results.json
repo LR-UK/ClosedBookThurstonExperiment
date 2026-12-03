@@ -1,0 +1,12 @@
+{
+  "cyclic_cover_cases": 1000,
+  "maximum_invariant_push_density_error": 7.771561172376096e-16,
+  "maximum_covector_error_to_bound_ratio": 0.4472110478505899,
+  "maximum_measure_error_to_bound_ratio": 0.7303172994482983,
+  "smallest_epsilon_above_1e_minus_12": 3.204103649068202e-11,
+  "nonergodic_zero_defect_density_distance": 0.6000000000000001,
+  "scope": "Finite permutation-cover models of the Hilbert and measure estimates. No entire-map realization is asserted.",
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0
+}

@@ -1,0 +1,15 @@
+{
+  "tripod_bundle_cases": 600,
+  "largest_tripod_edge_increase": 2.2737367544323206e-13,
+  "line_bundle_cases": 600,
+  "largest_line_edge_increase": 3.126388037344441e-13,
+  "zero_energy_chain": {
+    "core_vertices": 9,
+    "L": 1.0,
+    "maximum_radius": 8.0,
+    "edge_energy": 0.0
+  },
+  "tests_run": 3,
+  "successful": true,
+  "scope": "Uniform bounded competitors for fixed graph/tree bundles only."
+}

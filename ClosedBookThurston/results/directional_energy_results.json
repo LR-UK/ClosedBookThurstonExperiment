@@ -1,0 +1,108 @@
+{
+  "annular_finite_elements": [
+    {
+      "epsilon": 0.01,
+      "angle_exponent": 0.25,
+      "normalized_energy": 0.09456829313972963
+    },
+    {
+      "epsilon": 0.01,
+      "angle_exponent": 0.5,
+      "normalized_energy": 0.5033461452953153
+    },
+    {
+      "epsilon": 0.01,
+      "angle_exponent": 0.75,
+      "normalized_energy": 0.9099454269295865
+    },
+    {
+      "epsilon": 0.0001,
+      "angle_exponent": 0.25,
+      "normalized_energy": 0.009934714610800638
+    },
+    {
+      "epsilon": 0.0001,
+      "angle_exponent": 0.5,
+      "normalized_energy": 0.5000333346111459
+    },
+    {
+      "epsilon": 0.0001,
+      "angle_exponent": 0.75,
+      "normalized_energy": 0.9900999934653429
+    },
+    {
+      "epsilon": 1e-06,
+      "angle_exponent": 0.25,
+      "normalized_energy": 0.0009993347314356865
+    },
+    {
+      "epsilon": 1e-06,
+      "angle_exponent": 0.5,
+      "normalized_energy": 0.5000003333334698
+    },
+    {
+      "epsilon": 1e-06,
+      "angle_exponent": 0.75,
+      "normalized_energy": 0.9990009999993363
+    }
+  ],
+  "maximum_relative_energy_error": 1.7484980555613938e-14,
+  "grouping_counterexample": {
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0.5,
+        0
+      ]
+    ],
+    "moduli": [
+      100,
+      1
+    ],
+    "spectral_radius": 0.7071067811865476,
+    "outward_factor": 2,
+    "domination_first_minor": "701/901",
+    "domination_determinant": "33250/901",
+    "scope": "algebraic grouped-profile example, not an entire map"
+  },
+  "strip_averages": [
+    {
+      "averaging_radius": 0.2,
+      "vertical_energy": 1.3193244183218837,
+      "radius_times_energy": 0.26386488366437677
+    },
+    {
+      "averaging_radius": 0.7,
+      "vertical_energy": 1.1863114062119493,
+      "radius_times_energy": 0.8304179843483644
+    },
+    {
+      "averaging_radius": 2,
+      "vertical_energy": 0.7506711504016828,
+      "radius_times_energy": 1.5013423008033655
+    },
+    {
+      "averaging_radius": 8,
+      "vertical_energy": 0.23437500000000594,
+      "radius_times_energy": 1.8750000000000475
+    },
+    {
+      "averaging_radius": 32,
+      "vertical_energy": 0.06152343749999997,
+      "radius_times_energy": 1.9687499999999991
+    },
+    {
+      "averaging_radius": 128,
+      "vertical_energy": 0.015563964843749997,
+      "radius_times_energy": 1.9921874999999996
+    }
+  ],
+  "tripod_couplings_checked": 600,
+  "largest_barycenter_to_transport_ratio": 1.0000000000000002,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0
+}

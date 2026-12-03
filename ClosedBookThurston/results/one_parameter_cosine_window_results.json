@@ -1,0 +1,219 @@
+{
+  "one_parameter_realizations": [
+    {
+      "m": 1,
+      "d": 0.598907729244976,
+      "lambda": 6.882093036424562,
+      "p_fixed": 5.68427757793461,
+      "epsilon_fixed": 0.17404813508773054,
+      "fixed_point_multiplier": 3.879715579651851
+    },
+    {
+      "m": 2,
+      "d": 0.31312124122215307,
+      "lambda": 12.879491855581325,
+      "p_fixed": 12.25324937313702,
+      "epsilon_fixed": 0.04862322904245031,
+      "fixed_point_multiplier": 3.9672648333206766
+    },
+    {
+      "m": 5,
+      "d": 0.1269819219187722,
+      "lambda": 31.542908457816704,
+      "p_fixed": 31.288944613979158,
+      "epsilon_fixed": 0.008051376878488559,
+      "fixed_point_multiplier": 3.9946237521885704
+    },
+    {
+      "m": 20,
+      "d": 0.031825615313322814,
+      "lambda": 125.69553175890505,
+      "p_fixed": 125.6318805282784,
+      "epsilon_fixed": 0.0005063921504284696,
+      "fixed_point_multiplier": 3.9996623710370303
+    }
+  ],
+  "one_parameter_thin_windows": [
+    {
+      "log_inverse_epsilon_start": 10,
+      "k": 1,
+      "one_step_displacement_half_log_K": 0.15091503649968582,
+      "iterate_derivative_norm": 0.6759069411314076,
+      "predicted_iterate_norm": 0.6761915723684792,
+      "new_epsilon": 0.0015154275119282977
+    },
+    {
+      "log_inverse_epsilon_start": 10,
+      "k": 2,
+      "one_step_displacement_half_log_K": 0.09677902050232312,
+      "iterate_derivative_norm": 0.4091797459273476,
+      "predicted_iterate_norm": 0.41040583568230443,
+      "new_epsilon": 0.008724867656845317
+    },
+    {
+      "log_inverse_epsilon_start": 10,
+      "k": 3,
+      "one_step_displacement_half_log_K": 0.05623252294200266,
+      "iterate_derivative_norm": 0.22758291692300223,
+      "predicted_iterate_norm": 0.22977434879951453,
+      "new_epsilon": 0.020820255998825348
+    },
+    {
+      "log_inverse_epsilon_start": 40,
+      "k": 1,
+      "one_step_displacement_half_log_K": 0.27740851273583156,
+      "iterate_derivative_norm": 0.8708111414500171,
+      "predicted_iterate_norm": 0.8708111415550611,
+      "new_epsilon": 4.639225589893272e-10
+    },
+    {
+      "log_inverse_epsilon_start": 40,
+      "k": 2,
+      "one_step_displacement_half_log_K": 0.23166186913247772,
+      "iterate_derivative_norm": 0.6920100436511513,
+      "predicted_iterate_norm": 0.6920109358796497,
+      "new_epsilon": 4.84793538122172e-06
+    },
+    {
+      "log_inverse_epsilon_start": 40,
+      "k": 3,
+      "one_step_displacement_half_log_K": 0.17454196506649958,
+      "iterate_derivative_norm": 0.4904939464398932,
+      "predicted_iterate_norm": 0.49056102705679583,
+      "new_epsilon": 0.0004954571676924755
+    },
+    {
+      "log_inverse_epsilon_start": 160,
+      "k": 1,
+      "one_step_displacement_half_log_K": 0.3272288461899291,
+      "iterate_derivative_norm": 0.9620493904790086,
+      "predicted_iterate_norm": 0.9620493904790085,
+      "new_epsilon": 4.062342881790061e-36
+    },
+    {
+      "log_inverse_epsilon_start": 160,
+      "k": 2,
+      "one_step_displacement_half_log_K": 0.3099942634494567,
+      "iterate_derivative_norm": 0.8941800357245141,
+      "predicted_iterate_norm": 0.894180035724514,
+      "new_epsilon": 4.536526144220897e-19
+    },
+    {
+      "log_inverse_epsilon_start": 160,
+      "k": 3,
+      "one_step_displacement_half_log_K": 0.2805801775879896,
+      "iterate_derivative_norm": 0.7836169460416073,
+      "predicted_iterate_norm": 0.7836169460724451,
+      "new_epsilon": 1.5159917521002381e-10
+    },
+    {
+      "log_inverse_epsilon_start": 640,
+      "k": 1,
+      "one_step_displacement_half_log_K": 0.34158789604614287,
+      "iterate_derivative_norm": 0.9900781609972461,
+      "predicted_iterate_norm": 0.9900781609972462,
+      "new_epsilon": 2.388366221924813e-140
+    },
+    {
+      "log_inverse_epsilon_start": 640,
+      "k": 2,
+      "one_step_displacement_half_log_K": 0.33674891093307163,
+      "iterate_derivative_norm": 0.9708136475714852,
+      "predicted_iterate_norm": 0.9708136475714856,
+      "new_epsilon": 3.4784485951124854e-71
+    },
+    {
+      "log_inverse_epsilon_start": 640,
+      "k": 3,
+      "one_step_displacement_half_log_K": 0.32748507488291617,
+      "iterate_derivative_norm": 0.9344494207442036,
+      "predicted_iterate_norm": 0.9344494207442035,
+      "new_epsilon": 1.3274798094431115e-36
+    }
+  ],
+  "one_parameter_full_pushforwards": [
+    {
+      "m": 1,
+      "epsilon": 0.02,
+      "w": [
+        0.25,
+        0.4
+      ],
+      "absolute_error": 5.181471198824278e-12,
+      "analytic_tail_bound": 3.3698042989543326e-06
+    },
+    {
+      "m": 1,
+      "epsilon": 0.02,
+      "w": [
+        -0.5,
+        0.7
+      ],
+      "absolute_error": 4.059484341846052e-12,
+      "analytic_tail_bound": 2.6400495602346797e-06
+    },
+    {
+      "m": 1,
+      "epsilon": 0.2,
+      "w": [
+        0.25,
+        0.4
+      ],
+      "absolute_error": 5.132500872688185e-12,
+      "analytic_tail_bound": 2.95240108491953e-06
+    },
+    {
+      "m": 1,
+      "epsilon": 0.2,
+      "w": [
+        -0.5,
+        0.7
+      ],
+      "absolute_error": 4.020977328100739e-12,
+      "analytic_tail_bound": 2.3130379376324215e-06
+    },
+    {
+      "m": 3,
+      "epsilon": 0.02,
+      "w": [
+        0.25,
+        0.4
+      ],
+      "absolute_error": 4.667687932498696e-11,
+      "analytic_tail_bound": 3.122708298589605e-06
+    },
+    {
+      "m": 3,
+      "epsilon": 0.02,
+      "w": [
+        -0.5,
+        0.7
+      ],
+      "absolute_error": 3.656818351423534e-11,
+      "analytic_tail_bound": 2.4464639305584785e-06
+    },
+    {
+      "m": 3,
+      "epsilon": 0.2,
+      "w": [
+        0.25,
+        0.4
+      ],
+      "absolute_error": 4.662695023183398e-11,
+      "analytic_tail_bound": 2.982335443865536e-06
+    },
+    {
+      "m": 3,
+      "epsilon": 0.2,
+      "w": [
+        -0.5,
+        0.7
+      ],
+      "absolute_error": 3.652966000518802e-11,
+      "analytic_tail_bound": 2.3364898013492056e-06
+    }
+  ],
+  "tests_run": 3,
+  "successful": true,
+  "scope": "Realized cosine examples; DS Proposition 3.7 with its mass condition is not contradicted."
+}

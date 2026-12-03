@@ -1,0 +1,118 @@
+{
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "samples": [
+    {
+      "kappa": 1,
+      "m": 1,
+      "source_height": 1.0,
+      "target_height": 1,
+      "inverse_scale": 1.0,
+      "log_monodromy_multiplier": -6.283185307179586
+    },
+    {
+      "kappa": 2,
+      "m": 4,
+      "source_height": 2.0,
+      "target_height": 2,
+      "inverse_scale": 0.5,
+      "log_monodromy_multiplier": -12.566370614359172
+    },
+    {
+      "kappa": 10,
+      "m": 100,
+      "source_height": 10.0,
+      "target_height": 10,
+      "inverse_scale": 0.1,
+      "log_monodromy_multiplier": -62.83185307179586
+    },
+    {
+      "kappa": 100,
+      "m": 10000,
+      "source_height": 100.0,
+      "target_height": 100,
+      "inverse_scale": 0.01,
+      "log_monodromy_multiplier": -628.3185307179587
+    },
+    {
+      "kappa": 1000,
+      "m": 1000000,
+      "source_height": 1000.0,
+      "target_height": 1000,
+      "inverse_scale": 0.001,
+      "log_monodromy_multiplier": -6283.185307179586
+    },
+    {
+      "spiral_n": 1,
+      "a": 1,
+      "b": 1,
+      "m": 2,
+      "source_height": 1.0,
+      "target_height": 1,
+      "slit_turns": 1,
+      "inverse_scale": 0.7071067811865475,
+      "phase": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "spiral_n": 2,
+      "a": 4,
+      "b": 2,
+      "m": 20,
+      "source_height": 2.0,
+      "target_height": 2,
+      "slit_turns": 4,
+      "inverse_scale": 0.22360679774997896,
+      "phase": [
+        0.6,
+        -0.8
+      ]
+    },
+    {
+      "spiral_n": 10,
+      "a": 100,
+      "b": 10,
+      "m": 10100,
+      "source_height": 10.000000000000002,
+      "target_height": 10,
+      "slit_turns": 100,
+      "inverse_scale": 0.00995037190209989,
+      "phase": [
+        0.9801980198019802,
+        -0.198019801980198
+      ]
+    },
+    {
+      "spiral_n": 100,
+      "a": 10000,
+      "b": 100,
+      "m": 100010000,
+      "source_height": 99.99999999999999,
+      "target_height": 100,
+      "slit_turns": 10000,
+      "inverse_scale": 9.999500037496875e-05,
+      "phase": [
+        0.9998000199980002,
+        -0.019998000199980003
+      ]
+    },
+    {
+      "spiral_n": 1000,
+      "a": 1000000,
+      "b": 1000,
+      "m": 1000001000000,
+      "source_height": 1000.0000000000001,
+      "target_height": 1000,
+      "slit_turns": 1000000,
+      "inverse_scale": 9.99999500000375e-07,
+      "phase": [
+        0.999998000002,
+        -0.001999998000002
+      ]
+    }
+  ],
+  "scope": "A slit-domain model, not an entire map or counterexample."
+}

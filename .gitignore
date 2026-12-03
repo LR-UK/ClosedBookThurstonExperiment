@@ -1,0 +1,11 @@
+# Local inputs and tool output containing extracts from the supplied publications
+references/
+extracted/
+*.pdf
+!/Codex_Closed_Book_Windows_Scientific_PDF_Guide.pdf
+/codex-session-01a23887-b6c0-7d71-b932-4952f1d3acf6.md
+/ClosedBookThurston/results/page_checks/*.png
+/ClosedBookThurston/results/run_report_data/bibliography_images/
+/ClosedBookThurston/results/run_report_data/reference_openings.json
+__pycache__/
+*.pyc
